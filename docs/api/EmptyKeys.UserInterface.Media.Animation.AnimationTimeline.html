@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AnimationTimeline | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AnimationTimeline | Empty Keys UI ">
+      
+      <meta name="description" content="Implements the base class of animations: a timeline that gives one property of its target a value at each point of its time. It runs in a storyboard, or on its own with Begin and Update.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline" class="text-break">
+Class AnimationTimeline  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Media.html">Media</a>.<a class="xref" href="EmptyKeys.UserInterface.Media.Animation.html">Animation</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Implements the base class of animations: a timeline that gives one property of its target a value at each
+point of its time. It runs in a storyboard, or on its own with Begin and Update.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class AnimationTimeline : Timeline</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html">DispatcherObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Freezable.html">Freezable</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html">Timeline</a></div>
+      <div><span class="xref">AnimationTimeline</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.BaseAnimation-2.html">BaseAnimation&lt;T, K&gt;</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.KeyFrameAnimation-1.html">KeyFrameAnimation&lt;T&gt;</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_AutoReverseProperty">Timeline.AutoReverseProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_BeginTimeProperty">Timeline.BeginTimeProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_DurationProperty">Timeline.DurationProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_RepeatBehaviorProperty">Timeline.RepeatBehaviorProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_FillBehaviorProperty">Timeline.FillBehaviorProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_Clone">Timeline.Clone()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_Name">Timeline.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_AutoReverse">Timeline.AutoReverse</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_BeginTime">Timeline.BeginTime</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_Duration">Timeline.Duration</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_RepeatBehavior">Timeline.RepeatBehavior</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_FillBehavior">Timeline.FillBehavior</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_IsRunning">Timeline.IsRunning</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html#EmptyKeys_UserInterface_Media_Animation_Timeline_Completed">Timeline.Completed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_Freeze">Freezable.Freeze()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_FreezeCore">Freezable.FreezeCore()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">Freezable.OnPropertyChanged(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_IsFrozen">Freezable.IsFrozen</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_Parent">Freezable.Parent</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_Changed">Freezable.Changed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetHashCode">DependencyObject.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_ClearValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.ClearValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.GetValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_ReadLocalValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.ReadLocalValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetLocalValueEnumerator">DependencyObject.GetLocalValueEnumerator()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_CoerceValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.CoerceValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_Binding_">DependencyObject.SetBinding(DependencyProperty, Binding)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_BindingBase_">DependencyObject.SetBinding(DependencyProperty, BindingBase)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_VerifyAccess">DispatcherObject.VerifyAccess()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_Dispatcher">DispatcherObject.Dispatcher</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline__ctor_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline__ctor" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.#ctor">
+  AnimationTimeline()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.html">AnimationTimeline</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected AnimationTimeline()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_IsAdditiveProperty" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.IsAdditiveProperty">
+  IsAdditiveProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The is additive property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty IsAdditiveProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_isAdditive" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.isAdditive">
+  isAdditive
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The is additive flag - local value</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected bool isAdditive</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_property" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.property">
+  property
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The property - local copy</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected DependencyProperty property</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_target" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.target">
+  target
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The target - local copy</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected DependencyObject target</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_EasingFunction_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.EasingFunction*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_EasingFunction" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.EasingFunction">
+  EasingFunction
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the easing function of the progress through the duration. In a key-frame animation it eases the
+time of the whole animation; each key frame can have its own easing too.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public EasingFunctionBase EasingFunction { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.EasingFunctionBase.html">EasingFunctionBase</a></dt>
+    <dd><p>The easing function.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_IsAdditive_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.IsAdditive*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_IsAdditive" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.IsAdditive">
+  IsAdditive
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether the animated value adds to the value the property had when the
+animation began.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsAdditive { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> if animation is additive; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_Begin_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.Begin*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_Begin_EmptyKeys_UserInterface_UIElement_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.Begin(EmptyKeys.UserInterface.UIElement)">
+  Begin(UIElement)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Starts the animation on its own, without a storyboard; Update moves its time. It reads its properties now:
+a change made after Begin applies to the next Begin.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Begin(UIElement host)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>host</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The host.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The target or a step of the property path is not found.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_BeginCore_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.BeginCore*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_BeginCore_EmptyKeys_UserInterface_UIElement_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.BeginCore(EmptyKeys.UserInterface.UIElement)">
+  BeginCore(UIElement)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Virtual core method for custom code of child animations</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void BeginCore(UIElement host)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>host</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The host.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_Stop_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.Stop*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_Stop_EmptyKeys_UserInterface_UIElement_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.Stop(EmptyKeys.UserInterface.UIElement)">
+  Stop(UIElement)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stops the animation, running or holding its value at its end: the property has its value without the
+animation again. An animation that another animation of the property replaced has no value to remove.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Stop(UIElement host)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>host</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The host.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_Update_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.Update*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_Update_System_Double_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.Update(System.Double)">
+  Update(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the time of an animation begun on its own (Begin) and sets its value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Update(double elapsedGameTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>elapsedGameTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The elapsed game time.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_UpdateCore_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.UpdateCore*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_UpdateCore_System_Double_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationTimeline.UpdateCore(System.Double)">
+  UpdateCore(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates animation core - virtual method for custom code of child animations</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual object UpdateCore(double progress)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>progress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The progress.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.notimplementedexception">NotImplementedException</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

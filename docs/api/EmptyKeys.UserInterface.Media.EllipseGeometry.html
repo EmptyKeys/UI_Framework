@@ -1,91 +1,166 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class EllipseGeometry
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class EllipseGeometry
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class EllipseGeometry | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class EllipseGeometry | Empty Keys UI ">
+      
+      <meta name="description" content="Implements Ellipse geometry generation (fill and stroke)">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
-          </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_Media_EllipseGeometry" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry" class="text-break">Class EllipseGeometry
+
+        <article data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Media_EllipseGeometry" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry" class="text-break">
+Class EllipseGeometry  
   </h1>
-  <div class="markdown level0 summary"><p>Implements Ellipse geometry generation (fill and stroke)</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
-    <div class="level2"><a class="xref" href="EmptyKeys.UserInterface.Freezable.html">Freezable</a></div>
-    <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html">Geometry</a></div>
-    <div class="level4"><span class="xref">EllipseGeometry</span></div>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Media.html">Media</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
   </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
+
+  <div class="markdown summary"><p>Implements Ellipse geometry generation (fill and stroke)</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class EllipseGeometry : Geometry</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html">DispatcherObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Freezable.html">Freezable</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html">Geometry</a></div>
+      <div><span class="xref">EllipseGeometry</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_TransformProperty">Geometry.TransformProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_Parse_System_String_">Geometry.Parse(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_FillContains_EmptyKeys_UserInterface_PointF_">Geometry.FillContains(PointF)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_StrokeContains_EmptyKeys_UserInterface_Media_Pen_EmptyKeys_UserInterface_PointF_">Geometry.StrokeContains(Pen, PointF)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_GetRenderBounds_EmptyKeys_UserInterface_Media_Pen_">Geometry.GetRenderBounds(Pen)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_FreezeCore">Geometry.FreezeCore()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">Geometry.OnPropertyChanged(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_GetRectangleGeometryData_System_Collections_Generic_List_EmptyKeys_UserInterface_PointF__EmptyKeys_UserInterface_Rect__System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__">Geometry.GetRectangleGeometryData(List&lt;PointF&gt;, ref Rect, float, out GeometryPrimitiveType)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_GetFillGeometryData_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__">Geometry.GetFillGeometryData(out GeometryPrimitiveType)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_Transform">Geometry.Transform</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_Empty">Geometry.Empty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_Freeze">Freezable.Freeze()</a>
+    </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_IsFrozen">Freezable.IsFrozen</a>
     </div>
@@ -96,19 +171,7 @@
       <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_Changed">Freezable.Changed</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_Freeze">Freezable.Freeze()</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Freezable.html#EmptyKeys_UserInterface_Freezable_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">Freezable.OnPropertyChanged(DependencyProperty)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetHashCode">DependencyObject.GetHashCode()</a>
@@ -126,7 +189,7 @@
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetLocalValueEnumerator">DependencyObject.GetLocalValueEnumerator()</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_CoerceValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.CoerceValue(DependencyProperty)</a>
@@ -135,542 +198,595 @@
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_Binding_">DependencyObject.SetBinding(DependencyProperty, Binding)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_BindingBase_">DependencyObject.SetBinding(DependencyProperty, BindingBase)</a>
     </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.Media.html">EmptyKeys.UserInterface.Media</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_Media_EllipseGeometry_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public class EllipseGeometry : Geometry</code></pre>
-  </div>
-  <h3 id="constructors">Constructors
-  </h3>
-  
-  
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_VerifyAccess">DispatcherObject.VerifyAccess()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_Dispatcher">DispatcherObject.Dispatcher</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor">EllipseGeometry()</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor">
+  EllipseGeometry()
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Media.EllipseGeometry.html">EllipseGeometry</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public EllipseGeometry()</code></pre>
   </div>
-  
-  
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_EmptyKeys_UserInterface_PointF_System_Single_System_Single_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor(EmptyKeys.UserInterface.PointF,System.Single,System.Single)">EllipseGeometry(PointF, Single, Single)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_EmptyKeys_UserInterface_PointF_System_Single_System_Single_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor(EmptyKeys.UserInterface.PointF,System.Single,System.Single)">
+  EllipseGeometry(PointF, float, float)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Media.EllipseGeometry.html">EllipseGeometry</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public EllipseGeometry(PointF center, float radiusX, float radiusY)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.PointF</span></td>
-        <td><span class="parametername">center</span></td>
-        <td><p>The center.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.Single</span></td>
-        <td><span class="parametername">radiusX</span></td>
-        <td><p>The radius x.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.Single</span></td>
-        <td><span class="parametername">radiusY</span></td>
-        <td><p>The radius y.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>center</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The center.</p>
+</dd>
+    <dt><code>radiusX</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The radius x.</p>
+</dd>
+    <dt><code>radiusY</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The radius y.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_EmptyKeys_UserInterface_Rect_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor(EmptyKeys.UserInterface.Rect)">EllipseGeometry(Rect)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry__ctor_EmptyKeys_UserInterface_Rect_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.#ctor(EmptyKeys.UserInterface.Rect)">
+  EllipseGeometry(Rect)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Media.EllipseGeometry.html">EllipseGeometry</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public EllipseGeometry(Rect rect)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.Rect</span></td>
-        <td><span class="parametername">rect</span></td>
-        <td><p>The rect.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="exceptions">Exceptions</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Condition</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.ArgumentException</span></td>
-        <td><p>Rectangle is empty.;rect</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="fields">Fields
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rect</code> <a class="xref" href="EmptyKeys.UserInterface.Rect.html">Rect</a></dt>
+    <dd><p>The rect.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>Rectangle is empty.;rect</p>
+</dd>
+  </dl>
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_CenterProperty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.CenterProperty">
+  CenterProperty
+  
   </h3>
-  
-  
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_CenterProperty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.CenterProperty">CenterProperty</h4>
+
   <div class="markdown level1 summary"><p>The center property</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public static readonly DependencyProperty CenterProperty</code></pre>
   </div>
-  <h5 class="fieldValue">Field Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusXProperty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusXProperty">
+  RadiusXProperty
   
-  
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusXProperty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusXProperty">RadiusXProperty</h4>
+  </h3>
+
   <div class="markdown level1 summary"><p>The radius x property</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public static readonly DependencyProperty RadiusXProperty</code></pre>
   </div>
-  <h5 class="fieldValue">Field Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusYProperty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusYProperty">
+  RadiusYProperty
   
-  
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusYProperty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusYProperty">RadiusYProperty</h4>
+  </h3>
+
   <div class="markdown level1 summary"><p>The radius y property</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public static readonly DependencyProperty RadiusYProperty</code></pre>
   </div>
-  <h5 class="fieldValue">Field Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="properties">Properties
-  </h3>
-  
-  
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_Bounds_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Bounds*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_Bounds" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Bounds">Bounds</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_Bounds" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Bounds">
+  Bounds
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets the bounds.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public override Rect Bounds { get; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.Rect</span></td>
-        <td><p>The bounds.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_Bounds">Geometry.Bounds</a></div>
-  
-  
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Rect.html">Rect</a></dt>
+    <dd><p>The bounds.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_Center_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Center*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_Center" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Center">Center</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_Center" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Center">
+  Center
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets or sets the center.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public PointF Center { get; set; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.PointF</span></td>
-        <td><p>The center.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The center.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusX_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusX*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusX" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusX">RadiusX</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusX" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusX">
+  RadiusX
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets or sets the radius x.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public float RadiusX { get; set; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Single</span></td>
-        <td><p>The radius x.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The radius x.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusY_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusY*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusY" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusY">RadiusY</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_RadiusY" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.RadiusY">
+  RadiusY
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets or sets the radius y.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public float RadiusY { get; set; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Single</span></td>
-        <td><p>The radius y.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="methods">Methods
-  </h3>
-  
-  
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The radius y.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_Contains_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Contains*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_Contains_EmptyKeys_UserInterface_PointF_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Contains(EmptyKeys.UserInterface.PointF)">Contains(PointF)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_Contains_EmptyKeys_UserInterface_PointF_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.Contains(EmptyKeys.UserInterface.PointF)">
+  Contains(PointF)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Determines whether [contains] [the specified local point].</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public override bool Contains(PointF localPoint)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.PointF</span></td>
-        <td><span class="parametername">localPoint</span></td>
-        <td><p>The local point.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_Contains_EmptyKeys_UserInterface_PointF_">Geometry.Contains(PointF)</a></div>
-  
-  
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>localPoint</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The local point.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_GetFillGeometryData_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.GetFillGeometryData*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_GetFillGeometryData_System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.GetFillGeometryData(System.Single,EmptyKeys.UserInterface.Media.GeometryPrimitiveType@)">GetFillGeometryData(Single, out GeometryPrimitiveType)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_GetFillGeometryData_System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.GetFillGeometryData(System.Single,EmptyKeys.UserInterface.Media.GeometryPrimitiveType@)">
+  GetFillGeometryData(float, out GeometryPrimitiveType)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets the fill geometry data.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public override List&lt;PointF&gt; GetFillGeometryData(float strokeThickness, out GeometryPrimitiveType primitiveType)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Single</span></td>
-        <td><span class="parametername">strokeThickness</span></td>
-        <td><p>The stroke thickness.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.Media.GeometryPrimitiveType</span></td>
-        <td><span class="parametername">primitiveType</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Collections.Generic.List</span>&lt;<span class="xref">EmptyKeys.UserInterface.PointF</span>&gt;</td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_GetFillGeometryData_System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__">Geometry.GetFillGeometryData(Single, out GeometryPrimitiveType)</a></div>
-  
-  
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>strokeThickness</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The stroke thickness.</p>
+</dd>
+    <dt><code>primitiveType</code> <a class="xref" href="EmptyKeys.UserInterface.Media.GeometryPrimitiveType.html">GeometryPrimitiveType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_GetStrokeGeometryData_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.GetStrokeGeometryData*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_GetStrokeGeometryData_System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.GetStrokeGeometryData(System.Single,EmptyKeys.UserInterface.Media.GeometryPrimitiveType@)">GetStrokeGeometryData(Single, out GeometryPrimitiveType)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_GetStrokeGeometryData_System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.GetStrokeGeometryData(System.Single,EmptyKeys.UserInterface.Media.GeometryPrimitiveType@)">
+  GetStrokeGeometryData(float, out GeometryPrimitiveType)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets the stroke geometry data.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public override List&lt;PointF&gt; GetStrokeGeometryData(float thickness, out GeometryPrimitiveType primitiveType)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Single</span></td>
-        <td><span class="parametername">thickness</span></td>
-        <td><p>The thickness.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">EmptyKeys.UserInterface.Media.GeometryPrimitiveType</span></td>
-        <td><span class="parametername">primitiveType</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Collections.Generic.List</span>&lt;<span class="xref">EmptyKeys.UserInterface.PointF</span>&gt;</td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_GetStrokeGeometryData_System_Single_EmptyKeys_UserInterface_Media_GeometryPrimitiveType__">Geometry.GetStrokeGeometryData(Single, out GeometryPrimitiveType)</a></div>
-  
-  
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thickness</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The thickness.</p>
+</dd>
+    <dt><code>primitiveType</code> <a class="xref" href="EmptyKeys.UserInterface.Media.GeometryPrimitiveType.html">GeometryPrimitiveType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_IsEmpty_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.IsEmpty*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_IsEmpty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.IsEmpty">IsEmpty()</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_IsEmpty" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.IsEmpty">
+  IsEmpty()
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Determines whether this instance is empty.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public override bool IsEmpty()</code></pre>
   </div>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_IsEmpty">Geometry.IsEmpty()</a></div>
-  
-  
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Media_EllipseGeometry_MayHaveCurves_" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.MayHaveCurves*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_EllipseGeometry_MayHaveCurves" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.MayHaveCurves">MayHaveCurves()</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Media_EllipseGeometry_MayHaveCurves" data-uid="EmptyKeys.UserInterface.Media.EllipseGeometry.MayHaveCurves">
+  MayHaveCurves()
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Mays the have curves, like rounded corners etc.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public override bool MayHaveCurves()</code></pre>
   </div>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html#EmptyKeys_UserInterface_Media_Geometry_MayHaveCurves">Geometry.MayHaveCurves()</a></div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
 </article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
-          </div>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
-        </div>
-      </footer>
-    </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    </footer>
   </body>
 </html>

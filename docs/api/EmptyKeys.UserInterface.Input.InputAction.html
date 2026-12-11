@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Enum InputAction | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Enum InputAction | Empty Keys UI ">
+      
+      <meta name="description" content="An action of a control that an  maps to the input gestures that trigger it.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Input.InputAction">
+
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Input_InputAction" data-uid="EmptyKeys.UserInterface.Input.InputAction" class="text-break">
+Enum InputAction  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Input.html">Input</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>An action of a control that an <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a> maps to the input gestures that trigger it.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public enum InputAction</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+  <h2 id="fields">Fields
+</h2>
+  <dl class="parameters">
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_Accept"><code>Accept = 1</code></dt>
+  
+  <dd><p>Activates the focused item: a menu item, a slot of a slot bar, the item of an open combo box. Default:
+Enter, the A button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_Cancel"><code>Cancel = 2</code></dt>
+  
+  <dd><p>Closes a menu or an open combo box. Default: Escape, the B button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_ClearText"><code>ClearText = 36</code></dt>
+  
+  <dd><p>Clears the text of the focused text box that has text and is not read only, like its
+<a class="xref" href="EmptyKeys.UserInterface.Controls.TextBox.html#EmptyKeys_UserInterface_Controls_TextBox_Clear">Clear()</a> method (one undo step). It takes key gestures and gamepad buttons; for
+a text box whose template shows a clear button, like a search box. Default: the C button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_ContextMenu"><code>ContextMenu = 13</code></dt>
+  
+  <dd><p>Opens the context menu of the focused element. Default: the Apps key with any modifiers, Shift+F10.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardBackspace"><code>KeyboardBackspace = 25</code></dt>
+  
+  <dd><p>Backspace on the on-screen keyboard. Default: the C button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardCaretLeft"><code>KeyboardCaretLeft = 27</code></dt>
+  
+  <dd><p>Moves the caret left from the on-screen keyboard. Default: the left shoulder button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardCaretRight"><code>KeyboardCaretRight = 28</code></dt>
+  
+  <dd><p>Moves the caret right from the on-screen keyboard. Default: the right shoulder button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardClose"><code>KeyboardClose = 24</code></dt>
+  
+  <dd><p>Hides the on-screen keyboard. Default: the B button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardMoveDown"><code>KeyboardMoveDown = 30</code></dt>
+  
+  <dd><p>Moves the selected key of the on-screen keyboard down. Default: the D-pad down, the left thumb stick down.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardMoveLeft"><code>KeyboardMoveLeft = 31</code></dt>
+  
+  <dd><p>Moves the selected key of the on-screen keyboard left. Default: the D-pad left, the left thumb stick left.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardMoveRight"><code>KeyboardMoveRight = 32</code></dt>
+  
+  <dd><p>Moves the selected key of the on-screen keyboard right. Default: the D-pad right, the left thumb stick
+right.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardMoveUp"><code>KeyboardMoveUp = 29</code></dt>
+  
+  <dd><p>Moves the selected key of the on-screen keyboard up. Default: the D-pad up, the left thumb stick up.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardPress"><code>KeyboardPress = 23</code></dt>
+  
+  <dd><p>Presses the selected key of the on-screen keyboard. Default: the A button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_KeyboardSpace"><code>KeyboardSpace = 26</code></dt>
+  
+  <dd><p>Space on the on-screen keyboard. Default: the D button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveDown"><code>MoveDown = 5</code></dt>
+  
+  <dd><p>Moves down in a list, combo box, data grid or menu. Default: Down with any modifiers, the D-pad down.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveFocusDown"><code>MoveFocusDown = 15</code></dt>
+  
+  <dd><p>Moves the focus to the control below. Default: Down, the D-pad down, the left thumb stick down.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveFocusLeft"><code>MoveFocusLeft = 16</code></dt>
+  
+  <dd><p>Moves the focus to the control on the left. Default: Left, the D-pad left, the left thumb stick left.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveFocusNext"><code>MoveFocusNext = 18</code></dt>
+  
+  <dd><p>Moves the focus to the next control in tab order, or to the next item of a menu. Default: Tab.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveFocusPrevious"><code>MoveFocusPrevious = 19</code></dt>
+  
+  <dd><p>Moves the focus to the previous control in tab order, or to the previous item of a menu. Default: Shift+Tab.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveFocusRight"><code>MoveFocusRight = 17</code></dt>
+  
+  <dd><p>Moves the focus to the control on the right. Default: Right, the D-pad right, the left thumb stick right.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveFocusUp"><code>MoveFocusUp = 14</code></dt>
+  
+  <dd><p>Moves the focus to the control above. Default: Up, the D-pad up, the left thumb stick up.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveLeft"><code>MoveLeft = 6</code></dt>
+  
+  <dd><p>Moves left in a list, combo box, tab control, menu, slot bar, slider or numeric text box. Default: Left with
+any modifiers, the D-pad left.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MovePageDown"><code>MovePageDown = 11</code></dt>
+  
+  <dd><p>Moves a page down in a list. Default: Page Down with any modifiers.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MovePageUp"><code>MovePageUp = 10</code></dt>
+  
+  <dd><p>Moves a page up in a list. Default: Page Up with any modifiers.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveRight"><code>MoveRight = 7</code></dt>
+  
+  <dd><p>Moves right in a list, combo box, tab control, menu, slot bar, slider or numeric text box. Default: Right
+with any modifiers, the D-pad right.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveToEnd"><code>MoveToEnd = 9</code></dt>
+  
+  <dd><p>Moves to the last item of a list, combo box or tab control. Default: End with any modifiers.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveToHome"><code>MoveToHome = 8</code></dt>
+  
+  <dd><p>Moves to the first item of a list, combo box or tab control. Default: Home with any modifiers.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_MoveUp"><code>MoveUp = 4</code></dt>
+  
+  <dd><p>Moves up in a list, combo box, data grid or menu. Default: Up with any modifiers, the D-pad up.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_NextTabItem"><code>NextTabItem = 20</code></dt>
+  
+  <dd><p>Selects the next tab of a tab control, also from its content. Default: E, the right trigger.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_Press"><code>Press = 0</code></dt>
+  
+  <dd><p>Presses a button: the button is pressed while the input is down. Default: Enter, Space, the A button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_PreviousTabItem"><code>PreviousTabItem = 21</code></dt>
+  
+  <dd><p>Selects the previous tab of a tab control, also from its content. Default: Q, the left trigger.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_SelectAll"><code>SelectAll = 12</code></dt>
+  
+  <dd><p>Selects all items of a list or data grid. Default: Ctrl+A and Ctrl+/ (the / key of the main keyboard and of
+the numeric keypad).</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_SelectItem"><code>SelectItem = 33</code></dt>
+  
+  <dd><p>Selects the focused item of a list box or the focused row of a data grid that select several items
+(<a class="xref" href="EmptyKeys.UserInterface.Controls.SelectionMode.html#EmptyKeys_UserInterface_Controls_SelectionMode_Multiple">Multiple</a> and <a class="xref" href="EmptyKeys.UserInterface.Controls.SelectionMode.html#EmptyKeys_UserInterface_Controls_SelectionMode_Extended">Extended</a>, the
+Extended mode of the data grid). In these lists the gamepad moves only the focus, the selection changes with
+this action. Alone it selects only the focused item and the range of
+<a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectRangeModifier">SelectRangeModifier</a> starts there; with <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectToggleModifier">SelectToggleModifier</a> held it toggles the
+item and keeps the rest of the selection; with <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectRangeModifier">SelectRangeModifier</a> held it selects the items
+from where the range starts to the focused item; with both held it selects all items that are not hidden or
+collapsed. In the Multiple mode of the list box it always toggles the item. Held together with
+<a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectToggleModifier">SelectToggleModifier</a>, each item the focus moves to gets the selection state the last selected
+item got. Default: the A button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_SelectRangeModifier"><code>SelectRangeModifier = 35</code></dt>
+  
+  <dd><p>Held while <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectItem">SelectItem</a> is pressed, the items from where the range starts to the focused item
+become the selection; held while the focus moves, the range keeps its start. The gesture is checked as held
+in the gamepad state: a button, or a trigger pulled at least halfway. Default: the left shoulder button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_SelectToggleModifier"><code>SelectToggleModifier = 34</code></dt>
+  
+  <dd><p>Held while <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectItem">SelectItem</a> is pressed, the item is toggled and the rest of the selection stays;
+held with <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectItem">SelectItem</a> while the focus moves, the items are selected as they are passed. The
+gesture is checked as held in the gamepad state: a button, or a trigger pulled at least halfway. Default:
+the right shoulder button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_ShowVirtualKeyboard"><code>ShowVirtualKeyboard = 22</code></dt>
+  
+  <dd><p>Shows the on-screen keyboard for a text box when the button is released after a press on the text box.
+Default: the A button.</p>
+</dd>
+    <dt id="EmptyKeys_UserInterface_Input_InputAction_ToggleDropDown"><code>ToggleDropDown = 3</code></dt>
+  
+  <dd><p>Opens and closes the drop-down of a combo box. Default: Alt+Down, the A button.</p>
+</dd>
+  </dl>
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

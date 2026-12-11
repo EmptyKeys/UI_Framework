@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class TextureBase | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class TextureBase | Empty Keys UI ">
+      
+      <meta name="description" content="Implements abstract multi-render texture">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Media.TextureBase">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Media_TextureBase" data-uid="EmptyKeys.UserInterface.Media.TextureBase" class="text-break">
+Class TextureBase  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Media.html">Media</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Implements abstract multi-render texture</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class TextureBase : IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">TextureBase</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.MonoGameTexture.html">MonoGameTexture</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase__ctor_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase__ctor_System_Object_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.#ctor(System.Object)">
+  TextureBase(object)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Media.TextureBase.html">TextureBase</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TextureBase(object nativeTexture)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>nativeTexture</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The native texture.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_Format_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Format*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_Format" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Format">
+  Format
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the format.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract TextureSurfaceFormat Format { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Media.TextureSurfaceFormat.html">TextureSurfaceFormat</a></dt>
+    <dd><p>The format.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_Height_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Height*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_Height" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Height">
+  Height
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the height.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract int Height { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The height.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_Width_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Width*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_Width" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Width">
+  Width
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the width.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract int Width { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The width.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_Dispose_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Dispose*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_Dispose" data-uid="EmptyKeys.UserInterface.Media.TextureBase.Dispose">
+  Dispose()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_GenerateLinearGradient_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateLinearGradient*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_GenerateLinearGradient_EmptyKeys_UserInterface_PointF_EmptyKeys_UserInterface_PointF_EmptyKeys_UserInterface_Thickness_System_Collections_Generic_List_EmptyKeys_UserInterface_Media_GradientStop__EmptyKeys_UserInterface_Media_GradientSpreadMethod_System_Boolean_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateLinearGradient(EmptyKeys.UserInterface.PointF,EmptyKeys.UserInterface.PointF,EmptyKeys.UserInterface.Thickness,System.Collections.Generic.List{EmptyKeys.UserInterface.Media.GradientStop},EmptyKeys.UserInterface.Media.GradientSpreadMethod,System.Boolean)">
+  GenerateLinearGradient(PointF, PointF, Thickness, List&lt;GradientStop&gt;, GradientSpreadMethod, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Generates the linear gradient texture content</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void GenerateLinearGradient(PointF lineStart, PointF lineEnd, Thickness borderThickness, List&lt;GradientStop&gt; sortedStops, GradientSpreadMethod spread, bool isBorder)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lineStart</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The line start.</p>
+</dd>
+    <dt><code>lineEnd</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The line end.</p>
+</dd>
+    <dt><code>borderThickness</code> <a class="xref" href="EmptyKeys.UserInterface.Thickness.html">Thickness</a></dt>
+    <dd><p>The border thickness.</p>
+</dd>
+    <dt><code>sortedStops</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Media.GradientStop.html">GradientStop</a>&gt;</dt>
+    <dd><p>The sorted stops.</p>
+</dd>
+    <dt><code>spread</code> <a class="xref" href="EmptyKeys.UserInterface.Media.GradientSpreadMethod.html">GradientSpreadMethod</a></dt>
+    <dd><p>The spread.</p>
+</dd>
+    <dt><code>isBorder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>if set to <code>true</code> [is border].</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_GenerateOneToOne_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateOneToOne*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_GenerateOneToOne" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateOneToOne">
+  GenerateOneToOne()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Generates the one to one white texture content</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void GenerateOneToOne()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_GenerateRadialGradient_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateRadialGradient*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_GenerateRadialGradient_EmptyKeys_UserInterface_PointF_EmptyKeys_UserInterface_PointF_System_Single_System_Single_EmptyKeys_UserInterface_Media_MatrixF_System_Collections_Generic_List_EmptyKeys_UserInterface_Media_GradientStop__EmptyKeys_UserInterface_Media_GradientSpreadMethod_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateRadialGradient(EmptyKeys.UserInterface.PointF,EmptyKeys.UserInterface.PointF,System.Single,System.Single,EmptyKeys.UserInterface.Media.MatrixF,System.Collections.Generic.List{EmptyKeys.UserInterface.Media.GradientStop},EmptyKeys.UserInterface.Media.GradientSpreadMethod)">
+  GenerateRadialGradient(PointF, PointF, float, float, MatrixF, List&lt;GradientStop&gt;, GradientSpreadMethod)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Generates the radial gradient texture content: a point has the color at its offset on the line from the
+gradient origin (offset 0) through the point to the ellipse (offset 1); the spread method gives the colors
+outside the ellipse.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void GenerateRadialGradient(PointF center, PointF gradientOrigin, float radiusX, float radiusY, MatrixF textureToGradient, List&lt;GradientStop&gt; sortedStops, GradientSpreadMethod spread)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>center</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The center of the ellipse.</p>
+</dd>
+    <dt><code>gradientOrigin</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The point the gradient starts at.</p>
+</dd>
+    <dt><code>radiusX</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The horizontal radius of the ellipse.</p>
+</dd>
+    <dt><code>radiusY</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd><p>The vertical radius of the ellipse.</p>
+</dd>
+    <dt><code>textureToGradient</code> <a class="xref" href="EmptyKeys.UserInterface.Media.MatrixF.html">MatrixF</a></dt>
+    <dd><p>Maps a point of the texture (pixel x, y is the square from x, y to x + 1,
+y + 1) to the units of the center, the origin and the radii.</p>
+</dd>
+    <dt><code>sortedStops</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Media.GradientStop.html">GradientStop</a>&gt;</dt>
+    <dd><p>The stops, sorted by offset.</p>
+</dd>
+    <dt><code>spread</code> <a class="xref" href="EmptyKeys.UserInterface.Media.GradientSpreadMethod.html">GradientSpreadMethod</a></dt>
+    <dd><p>The spread method.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_GenerateSolidColor_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateSolidColor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_GenerateSolidColor_EmptyKeys_UserInterface_Thickness_System_Boolean_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GenerateSolidColor(EmptyKeys.UserInterface.Thickness,System.Boolean)">
+  GenerateSolidColor(Thickness, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Generates the solid color texture content</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void GenerateSolidColor(Thickness borderThickness, bool isBorder)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>borderThickness</code> <a class="xref" href="EmptyKeys.UserInterface.Thickness.html">Thickness</a></dt>
+    <dd><p>The border thickness.</p>
+</dd>
+    <dt><code>isBorder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>if set to <code>true</code> [is border].</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_GetNativeTexture_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GetNativeTexture*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_GetNativeTexture" data-uid="EmptyKeys.UserInterface.Media.TextureBase.GetNativeTexture">
+  GetNativeTexture()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the native texture.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract object GetNativeTexture()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_TextureBase_SetColorData_" data-uid="EmptyKeys.UserInterface.Media.TextureBase.SetColorData*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_TextureBase_SetColorData_System_UInt32___" data-uid="EmptyKeys.UserInterface.Media.TextureBase.SetColorData(System.UInt32[])">
+  SetColorData(uint[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the color data.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void SetColorData(uint[] data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a>[]</dt>
+    <dd><p>The data.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

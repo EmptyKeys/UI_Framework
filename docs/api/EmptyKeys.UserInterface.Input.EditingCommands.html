@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class EditingCommands | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class EditingCommands | Empty Keys UI ">
+      
+      <meta name="description" content="The caret, selection and delete commands of text boxes. The commands have no gestures of their own: the text box type registers class input bindings for its keys (Left runs MoveLeftByCharacter, Shift+Left SelectLeftByCharacter, Ctrl+Backspace DeletePreviousWord and so on). An input binding of a text box to another command, or to , changes or switches off one of its keys; the class input bindings of the text box type change them for every text box. The commands run on a text box from code and from command sources too.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Input.EditingCommands">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Input_EditingCommands" data-uid="EmptyKeys.UserInterface.Input.EditingCommands" class="text-break">
+Class EditingCommands  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Input.html">Input</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>The caret, selection and delete commands of text boxes. The commands have no gestures of their own: the text box
+type registers class input bindings for its keys (Left runs MoveLeftByCharacter, Shift+Left
+SelectLeftByCharacter, Ctrl+Backspace DeletePreviousWord and so on). An input binding of a text box to another
+command, or to <a class="xref" href="EmptyKeys.UserInterface.Input.ApplicationCommands.html#EmptyKeys_UserInterface_Input_ApplicationCommands_NotACommand">NotACommand</a>, changes or switches off one of its keys; the class
+input bindings of the text box type change them for every text box. The commands run on a text box from code
+and from command sources too.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class EditingCommands</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">EditingCommands</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_Backspace" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.Backspace">
+  Backspace
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes the selection, else the character before the caret. Keys: Backspace, Shift+Backspace.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand Backspace</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_Delete" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.Delete">
+  Delete
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes the selection, else the character after the caret. Key: Delete.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand Delete</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_DeleteNextWord" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.DeleteNextWord">
+  DeleteNextWord
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes the selection, else the rest of the word after the caret and the spaces after it. Key: Ctrl+Delete.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand DeleteNextWord</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_DeletePreviousWord" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.DeletePreviousWord">
+  DeletePreviousWord
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes the selection, else the text back to the start of the word before the caret. Key: Ctrl+Backspace.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand DeletePreviousWord</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_EnterLineBreak" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.EnterLineBreak">
+  EnterLineBreak
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Inserts a line break in place of the selection in a box that accepts return. Key: Shift+Enter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand EnterLineBreak</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_EnterParagraphBreak" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.EnterParagraphBreak">
+  EnterParagraphBreak
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Inserts a line break in place of the selection in a box that accepts return. Key: Enter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand EnterParagraphBreak</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveDownByLine" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveDownByLine">
+  MoveDownByLine
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret one line down. Key: Down.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveDownByLine</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveDownByPage" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveDownByPage">
+  MoveDownByPage
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret one page down. Key: PageDown.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveDownByPage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveDownByParagraph" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveDownByParagraph">
+  MoveDownByParagraph
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the end of the paragraph; the text of a text box is one paragraph, so the caret goes to
+the end of the text. Key: Ctrl+Down.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveDownByParagraph</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveLeftByCharacter" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveLeftByCharacter">
+  MoveLeftByCharacter
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret one character to the left; a selection collapses to its start. Key: Left.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveLeftByCharacter</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveLeftByWord" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveLeftByWord">
+  MoveLeftByWord
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the previous word start. Key: Ctrl+Left.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveLeftByWord</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveRightByCharacter" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveRightByCharacter">
+  MoveRightByCharacter
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret one character to the right; a selection collapses to its end. Key: Right.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveRightByCharacter</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveRightByWord" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveRightByWord">
+  MoveRightByWord
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the next word start. Key: Ctrl+Right.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveRightByWord</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveToDocumentEnd" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveToDocumentEnd">
+  MoveToDocumentEnd
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the end of the text. Key: Ctrl+End.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveToDocumentEnd</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveToDocumentStart" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveToDocumentStart">
+  MoveToDocumentStart
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the start of the text. Key: Ctrl+Home.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveToDocumentStart</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveToLineEnd" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveToLineEnd">
+  MoveToLineEnd
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the end of its line. Key: End.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveToLineEnd</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveToLineStart" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveToLineStart">
+  MoveToLineStart
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the start of its line. Key: Home.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveToLineStart</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveUpByLine" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveUpByLine">
+  MoveUpByLine
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret one line up. Key: Up.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveUpByLine</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveUpByPage" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveUpByPage">
+  MoveUpByPage
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret one page up. Key: PageUp.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveUpByPage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_MoveUpByParagraph" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.MoveUpByParagraph">
+  MoveUpByParagraph
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves the caret to the start of the paragraph; the text of a text box is one paragraph, so the caret goes to
+the start of the text. Key: Ctrl+Up.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand MoveUpByParagraph</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectDownByLine" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectDownByLine">
+  SelectDownByLine
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection one line down. Key: Shift+Down.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectDownByLine</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectDownByPage" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectDownByPage">
+  SelectDownByPage
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection one page down. Key: Shift+PageDown.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectDownByPage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectDownByParagraph" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectDownByParagraph">
+  SelectDownByParagraph
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the end of the paragraph (in a text box the end of the text). Key: Ctrl+Shift+Down.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectDownByParagraph</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectLeftByCharacter" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectLeftByCharacter">
+  SelectLeftByCharacter
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection one character to the left. Key: Shift+Left.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectLeftByCharacter</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectLeftByWord" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectLeftByWord">
+  SelectLeftByWord
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the previous word start. Key: Ctrl+Shift+Left.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectLeftByWord</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectRightByCharacter" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectRightByCharacter">
+  SelectRightByCharacter
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection one character to the right. Key: Shift+Right.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectRightByCharacter</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectRightByWord" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectRightByWord">
+  SelectRightByWord
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the next word start. Key: Ctrl+Shift+Right.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectRightByWord</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectToDocumentEnd" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectToDocumentEnd">
+  SelectToDocumentEnd
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the end of the text. Key: Ctrl+Shift+End.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectToDocumentEnd</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectToDocumentStart" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectToDocumentStart">
+  SelectToDocumentStart
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the start of the text. Key: Ctrl+Shift+Home.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectToDocumentStart</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectToLineEnd" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectToLineEnd">
+  SelectToLineEnd
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the end of the line. Key: Shift+End.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectToLineEnd</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectToLineStart" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectToLineStart">
+  SelectToLineStart
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the start of the line. Key: Shift+Home.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectToLineStart</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectUpByLine" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectUpByLine">
+  SelectUpByLine
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection one line up. Key: Shift+Up.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectUpByLine</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectUpByPage" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectUpByPage">
+  SelectUpByPage
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection one page up. Key: Shift+PageUp.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectUpByPage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_SelectUpByParagraph" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.SelectUpByParagraph">
+  SelectUpByParagraph
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Extends the selection to the start of the paragraph (in a text box the start of the text). Key: Ctrl+Shift+Up.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand SelectUpByParagraph</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_TabBackward" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.TabBackward">
+  TabBackward
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Inserts a tab in place of the selection in a box that accepts tabs. Key: Shift+Tab.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand TabBackward</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_EditingCommands_TabForward" data-uid="EmptyKeys.UserInterface.Input.EditingCommands.TabForward">
+  TabForward
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Inserts a tab in place of the selection in a box that accepts tabs. Key: Tab.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedCommand TabForward</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.RoutedCommand.html">RoutedCommand</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,107 +1,213 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>API Reference for EmptyKeys UI </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="API Reference for EmptyKeys UI ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>API Reference | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="API Reference | Empty Keys UI ">
+      
+      
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
-          </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
-          </div>
-        </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="">
-<h1 id="api-reference-for-emptykeys-ui">API Reference for EmptyKeys UI</h1>
+      </nav>
+    </header>
 
-</article>
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
           </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-      </footer>
-    </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+
+        <article data-uid="">
+<h1 id="api-reference">API Reference</h1>
+
+<p>The library in <code>EmptyKeys.UserInterface</code> and <code>EmptyKeys.UserInterface.Core</code>, and the MonoGame engine in
+<code>EmptyKeys.UserInterface.MonoGame</code>. Most namespaces contain types of more than one assembly.</p>
+<h2 id="namespaces">Namespaces</h2>
+<table>
+<thead>
+<tr>
+<th>Namespace</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.html">EmptyKeys.UserInterface</a></td>
+<td>The foundation: <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a>, <a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a>, <a class="xref" href="EmptyKeys.UserInterface.Style.html">Style</a>, <a class="xref" href="EmptyKeys.UserInterface.DataTemplate.html">DataTemplate</a>, triggers, <a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a>, routed events, <a class="xref" href="EmptyKeys.UserInterface.Window.html">Window</a>, <a class="xref" href="EmptyKeys.UserInterface.MessageBox.html">MessageBox</a>, the asset managers (<a class="xref" href="EmptyKeys.UserInterface.FontManager.html">FontManager</a>, <a class="xref" href="EmptyKeys.UserInterface.ImageManager.html">ImageManager</a>), the <a class="xref" href="EmptyKeys.UserInterface.Engine.html">Engine</a> and <a class="xref" href="EmptyKeys.UserInterface.MonoGameEngine.html">MonoGameEngine</a>, and the core types (<a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a>, <a class="xref" href="EmptyKeys.UserInterface.Rect.html">Rect</a>, <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a>, <a class="xref" href="EmptyKeys.UserInterface.Thickness.html">Thickness</a>).</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Controls.html">EmptyKeys.UserInterface.Controls</a></td>
+<td>Controls and panels: <a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a>, buttons, text input, lists, <a class="xref" href="EmptyKeys.UserInterface.Controls.DataGrid.html">DataGrid</a>, tree view, tabs, menus, popups, <a class="xref" href="EmptyKeys.UserInterface.Controls.Grid.html">Grid</a> and the other panels, the <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html">ScreenManager</a>, and game controls such as <a class="xref" href="EmptyKeys.UserInterface.Controls.SlotBar.html">SlotBar</a> and <a class="xref" href="EmptyKeys.UserInterface.Controls.HintBar.html">HintBar</a>.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.html">EmptyKeys.UserInterface.Controls.Primitives</a></td>
+<td>The building blocks of control templates: base classes of buttons, selectors and range controls, scroll bars, thumbs and popups.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Data.html">EmptyKeys.UserInterface.Data</a></td>
+<td>Data binding: <a class="xref" href="EmptyKeys.UserInterface.Data.Binding.html">Binding</a>, multi bindings, relative sources and value converters.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Documents.html">EmptyKeys.UserInterface.Documents</a></td>
+<td>Text inlines (runs, bold, italic, underline, links, line breaks), text markup and undo.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Input.html">EmptyKeys.UserInterface.Input</a></td>
+<td>Keyboard, mouse, gamepad and touch input, the <a class="xref" href="EmptyKeys.UserInterface.Input.InputManager.html">InputManager</a>, commands (<a class="xref" href="EmptyKeys.UserInterface.Input.RelayCommand.html">RelayCommand</a>, <a class="xref" href="EmptyKeys.UserInterface.Input.AsyncRelayCommand.html">AsyncRelayCommand</a>), input bindings, the <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a> for rebinding, focus navigation and the MonoGame input devices.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Interactivity.html">EmptyKeys.UserInterface.Interactivity</a></td>
+<td>Behaviors and actions attached to elements in XAML.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Interactions.Core.html">EmptyKeys.UserInterface.Interactions.Core</a></td>
+<td>Ready-made behaviors and actions: <a class="xref" href="EmptyKeys.UserInterface.Interactions.Core.InvokeCommandAction.html">InvokeCommandAction</a>, call method, change property, play sound, event trigger behavior.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Media.html">EmptyKeys.UserInterface.Media</a></td>
+<td>Brushes, colors (<a class="xref" href="EmptyKeys.UserInterface.Media.ColorW.html">ColorW</a>), geometry, transforms, images (<a class="xref" href="EmptyKeys.UserInterface.Media.DrawingImage.html">DrawingImage</a>), fonts, sounds (<a class="xref" href="EmptyKeys.UserInterface.Media.SoundManager.html">SoundManager</a>) and the rendering resources of the engines.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.html">EmptyKeys.UserInterface.Media.Animation</a></td>
+<td><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a>, animations of numbers, points, thicknesses and solid color brushes, and easing functions.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Media.Effects.html">EmptyKeys.UserInterface.Media.Effects</a></td>
+<td>Shader effects of elements, such as the directional blur, and custom effects.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Media.Imaging.html">EmptyKeys.UserInterface.Media.Imaging</a></td>
+<td>Bitmap images.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Mvvm.html">EmptyKeys.UserInterface.Mvvm</a></td>
+<td>View model base classes (<a class="xref" href="EmptyKeys.UserInterface.Mvvm.BindableBase.html">BindableBase</a>, <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ViewModelBase.html">ViewModelBase</a>, screen and window view models) and services (<a class="xref" href="EmptyKeys.UserInterface.Mvvm.ServiceManager.html">ServiceManager</a>, message boxes, clipboard, file storage, localization, screens).</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Renderers.html">EmptyKeys.UserInterface.Renderers</a></td>
+<td>The abstract <a class="xref" href="EmptyKeys.UserInterface.Renderers.Renderer.html">Renderer</a> and the <a class="xref" href="EmptyKeys.UserInterface.Renderers.MonoGameRenderer.html">MonoGameRenderer</a>.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Shapes.html">EmptyKeys.UserInterface.Shapes</a></td>
+<td>Rectangles, ellipses, lines, polygons, polylines and paths.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Charts.html">EmptyKeys.UserInterface.Charts</a></td>
+<td>A <a class="xref" href="EmptyKeys.UserInterface.Charts.Chart.html">Chart</a> with line series.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Themes.html">EmptyKeys.UserInterface.Themes</a></td>
+<td>The themes (Empty Keys, Dark, Light, Fluent Dark, Fluent Light), the styles of every control and the resource keys they use.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Threading.html">EmptyKeys.UserInterface.Threading</a></td>
+<td>The <a class="xref" href="EmptyKeys.UserInterface.Threading.Dispatcher.html">Dispatcher</a>, which runs work and the code after an <code>await</code> on the game thread.</td>
+</tr>
+<tr>
+<td><a class="xref" href="EmptyKeys.UserInterface.Xaml.html">EmptyKeys.UserInterface.Xaml</a></td>
+<td><a class="xref" href="EmptyKeys.UserInterface.Xaml.XamlLoader.html">XamlLoader</a>, which builds screens and resource dictionaries from XAML at run time, and the catalog of the types the markup may use.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="where-to-start">Where to start</h2>
+<ul>
+<li><a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a>: the root of a screen; the game calls its <code>UpdateInput</code>,
+<code>UpdateLayout</code> and <code>Draw</code> every frame.</li>
+<li><a class="xref" href="EmptyKeys.UserInterface.MonoGameEngine.html">MonoGameEngine</a>: created once with the graphics device.</li>
+<li><a class="xref" href="EmptyKeys.UserInterface.FontManager.html">FontManager</a> and
+<a class="xref" href="EmptyKeys.UserInterface.ImageManager.html">ImageManager</a>: load the fonts and images of the screens.</li>
+<li><a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html">ScreenManager</a>: screens in layers, for games with menus.</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

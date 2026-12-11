@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Delegate CustomPopupPlacementCallback | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Delegate CustomPopupPlacementCallback | Empty Keys UI ">
+      
+      <meta name="description" content="Returns the positions where a popup with Custom placement can be, relative to the top left corner of its placement target. HorizontalOffset and VerticalOffset of the popup are added to them, the popup takes the one that shows most of it on the screen (the first of equal ones) and is moved onto the screen.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback" class="text-break">
+Delegate CustomPopupPlacementCallback  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Controls.html">Controls</a>.<a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.html">Primitives</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Returns the positions where a popup with Custom placement can be, relative to the top left corner of its
+placement target. HorizontalOffset and VerticalOffset of the popup are added to them, the popup takes the one
+that shows most of it on the screen (the first of equal ones) and is moved onto the screen.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public delegate CustomPopupPlacement[] CustomPopupPlacementCallback(Size popupSize, Size targetSize, PointF offset)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>popupSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd><p>The size of the popup.</p>
+</dd>
+    <dt><code>targetSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd><p>The size of the placement target.</p>
+</dd>
+    <dt><code>offset</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd><p>The HorizontalOffset and VerticalOffset of the popup (they are added to the positions).</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacement.html">CustomPopupPlacement</a>[]</dt>
+    <dd><p>The positions to choose from.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback__ctor_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback__ctor_System_Object_System_IntPtr_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.#ctor(System.Object,System.IntPtr)">
+  CustomPopupPlacementCallback(object, IntPtr)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CustomPopupPlacementCallback(object @object, IntPtr method)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>object</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+    <dt><code>method</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.intptr">IntPtr</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback_BeginInvoke_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.BeginInvoke*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback_BeginInvoke_EmptyKeys_UserInterface_Size_EmptyKeys_UserInterface_Size_EmptyKeys_UserInterface_PointF_System_AsyncCallback_System_Object_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.BeginInvoke(EmptyKeys.UserInterface.Size,EmptyKeys.UserInterface.Size,EmptyKeys.UserInterface.PointF,System.AsyncCallback,System.Object)">
+  BeginInvoke(Size, Size, PointF, AsyncCallback, object)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual IAsyncResult BeginInvoke(Size popupSize, Size targetSize, PointF offset, AsyncCallback callback, object @object)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>popupSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd></dd>
+    <dt><code>targetSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd></dd>
+    <dt><code>offset</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd></dd>
+    <dt><code>callback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.asynccallback">AsyncCallback</a></dt>
+    <dd></dd>
+    <dt><code>object</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncresult">IAsyncResult</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback_EndInvoke_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.EndInvoke*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback_EndInvoke_System_IAsyncResult_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.EndInvoke(System.IAsyncResult)">
+  EndInvoke(IAsyncResult)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual CustomPopupPlacement[] EndInvoke(IAsyncResult result)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>result</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncresult">IAsyncResult</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacement.html">CustomPopupPlacement</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback_Invoke_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.Invoke*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_Primitives_CustomPopupPlacementCallback_Invoke_EmptyKeys_UserInterface_Size_EmptyKeys_UserInterface_Size_EmptyKeys_UserInterface_PointF_" data-uid="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacementCallback.Invoke(EmptyKeys.UserInterface.Size,EmptyKeys.UserInterface.Size,EmptyKeys.UserInterface.PointF)">
+  Invoke(Size, Size, PointF)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual CustomPopupPlacement[] Invoke(Size popupSize, Size targetSize, PointF offset)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>popupSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd></dd>
+    <dt><code>targetSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd></dd>
+    <dt><code>offset</code> <a class="xref" href="EmptyKeys.UserInterface.PointF.html">PointF</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.CustomPopupPlacement.html">CustomPopupPlacement</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

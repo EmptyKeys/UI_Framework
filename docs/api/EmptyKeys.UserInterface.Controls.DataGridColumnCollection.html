@@ -1,413 +1,365 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class DataGridColumnCollection
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class DataGridColumnCollection
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class DataGridColumnCollection | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class DataGridColumnCollection | Empty Keys UI ">
+      
+      <meta name="description" content="Implements container for data grid columns">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
-          </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection" class="text-break">Class DataGridColumnCollection
-  </h1>
-  <div class="markdown level0 summary"><p>Implements container for data grid columns</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">System.Collections.ObjectModel.Collection</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div class="level2"><span class="xref">System.Collections.ObjectModel.ObservableCollection</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div class="level3"><span class="xref">DataGridColumnCollection</span></div>
-  </div>
-  <div classs="implements">
-    <h5>Implements</h5>
-    <div><span class="xref">System.Collections.Generic.IList</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div><span class="xref">System.Collections.Generic.ICollection</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div><span class="xref">System.Collections.Generic.IReadOnlyList</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div><span class="xref">System.Collections.Generic.IReadOnlyCollection</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
-    <div><span class="xref">System.Collections.IList</span></div>
-    <div><span class="xref">System.Collections.ICollection</span></div>
-    <div><span class="xref">System.Collections.IEnumerable</span></div>
-    <div><span class="xref">System.Collections.Specialized.INotifyCollectionChanged</span></div>
-    <div><span class="xref">System.ComponentModel.INotifyPropertyChanged</span></div>
-  </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.BlockReentrancy()</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.CheckReentrancy()</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.ClearItems()</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Move(System.Int32, System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.MoveItem(System.Int32, System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.OnPropertyChanged(System.ComponentModel.PropertyChangedEventArgs)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.RemoveItem(System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.CollectionChanged</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.PropertyChanged</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.ComponentModel.INotifyPropertyChanged.PropertyChanged</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.get_Item(System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.set_Item(System.Int32, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Add(EmptyKeys.UserInterface.Controls.DataGridColumn)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Clear()</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Contains(EmptyKeys.UserInterface.Controls.DataGridColumn)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.CopyTo(EmptyKeys.UserInterface.Controls.DataGridColumn[], System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.GetEnumerator()</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.IndexOf(EmptyKeys.UserInterface.Controls.DataGridColumn)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Insert(System.Int32, EmptyKeys.UserInterface.Controls.DataGridColumn)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Remove(EmptyKeys.UserInterface.Controls.DataGridColumn)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.RemoveAt(System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.ICollection.CopyTo(System.Array, System.Int32)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IEnumerable.GetEnumerator()</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.Add(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.Contains(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.IndexOf(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.Insert(System.Int32, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.Remove(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Count</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Item[System.Int32]</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.Items</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.Generic.ICollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.IsReadOnly</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.ICollection.IsSynchronized</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.ICollection.SyncRoot</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.IsFixedSize</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.IsReadOnly</span>
-    </div>
-    <div>
-      <span class="xref">System.Collections.ObjectModel.Collection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.System.Collections.IList.Item[System.Int32]</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetHashCode()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetType()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.MemberwiseClone()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ReferenceEquals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ToString()</span>
-    </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.Controls.html">EmptyKeys.UserInterface.Controls</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public class DataGridColumnCollection : ObservableCollection&lt;DataGridColumn&gt;, IList&lt;DataGridColumn&gt;, ICollection&lt;DataGridColumn&gt;, IReadOnlyList&lt;DataGridColumn&gt;, IReadOnlyCollection&lt;DataGridColumn&gt;, IEnumerable&lt;DataGridColumn&gt;, IList, ICollection, IEnumerable, INotifyCollectionChanged, INotifyPropertyChanged</code></pre>
-  </div>
-  <h3 id="methods">Methods
-  </h3>
-  
-  
-  <a id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_InsertItem_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.InsertItem*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_InsertItem_System_Int32_EmptyKeys_UserInterface_Controls_DataGridColumn_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.InsertItem(System.Int32,EmptyKeys.UserInterface.Controls.DataGridColumn)">InsertItem(Int32, DataGridColumn)</h4>
-  <div class="markdown level1 summary"><p>Inserts the item.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">protected override void InsertItem(int index, DataGridColumn item)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Int32</span></td>
-        <td><span class="parametername">index</span></td>
-        <td><p>The index.</p>
-</td>
-      </tr>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a></td>
-        <td><span class="parametername">item</span></td>
-        <td><p>The item.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.InsertItem(System.Int32, EmptyKeys.UserInterface.Controls.DataGridColumn)</span></div>
-  
-  
-  <a id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_OnCollectionChanged_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.OnCollectionChanged*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_OnCollectionChanged_System_Collections_Specialized_NotifyCollectionChangedEventArgs_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs)">OnCollectionChanged(NotifyCollectionChangedEventArgs)</h4>
-  <div class="markdown level1 summary"><p>Raises the <span class="xref">CollectionChanged</span> event.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">protected override void OnCollectionChanged(NotifyCollectionChangedEventArgs e)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Collections.Specialized.NotifyCollectionChangedEventArgs</span></td>
-        <td><span class="parametername">e</span></td>
-        <td><p>The <span class="xref">System.Collections.Specialized.NotifyCollectionChangedEventArgs</span> instance containing the event data.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs)</span></div>
-  
-  
-  <a id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_SetItem_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.SetItem*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_SetItem_System_Int32_EmptyKeys_UserInterface_Controls_DataGridColumn_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.SetItem(System.Int32,EmptyKeys.UserInterface.Controls.DataGridColumn)">SetItem(Int32, DataGridColumn)</h4>
-  <div class="markdown level1 summary"><p>Sets the item.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">protected override void SetItem(int index, DataGridColumn item)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Int32</span></td>
-        <td><span class="parametername">index</span></td>
-        <td><p>The index.</p>
-</td>
-      </tr>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a></td>
-        <td><span class="parametername">item</span></td>
-        <td><p>The item.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><span class="xref">System.Collections.ObjectModel.ObservableCollection&lt;EmptyKeys.UserInterface.Controls.DataGridColumn&gt;.SetItem(System.Int32, EmptyKeys.UserInterface.Controls.DataGridColumn)</span></div>
-  <h3 id="implements">Implements</h3>
-  <div>
-      <span class="xref">System.Collections.Generic.IList&lt;T&gt;</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.Generic.ICollection&lt;T&gt;</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.Generic.IReadOnlyList&lt;T&gt;</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.Generic.IReadOnlyCollection&lt;T&gt;</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.Generic.IEnumerable&lt;T&gt;</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.IList</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.ICollection</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.IEnumerable</span>
-  </div>
-  <div>
-      <span class="xref">System.Collections.Specialized.INotifyCollectionChanged</span>
-  </div>
-  <div>
-      <span class="xref">System.ComponentModel.INotifyPropertyChanged</span>
-  </div>
-</article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-      </footer>
+
+        <article data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection" class="text-break">
+Class DataGridColumnCollection  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Controls.html">Controls</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Implements container for data grid columns</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class DataGridColumnCollection : ObservableCollection&lt;DataGridColumn&gt;, IList&lt;DataGridColumn&gt;, ICollection&lt;DataGridColumn&gt;, IList, ICollection, IReadOnlyList&lt;DataGridColumn&gt;, IReadOnlyCollection&lt;DataGridColumn&gt;, IEnumerable&lt;DataGridColumn&gt;, IEnumerable, INotifyCollectionChanged, INotifyPropertyChanged</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1">Collection</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1">ObservableCollection</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><span class="xref">DataGridColumnCollection</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1">IList</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1">ICollection</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ilist">IList</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.icollection">ICollection</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerable">IEnumerable</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.specialized.inotifycollectionchanged">INotifyCollectionChanged</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.componentmodel.inotifypropertychanged">INotifyPropertyChanged</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.move">ObservableCollection&lt;DataGridColumn&gt;.Move(int, int)</a>
     </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.clearitems">ObservableCollection&lt;DataGridColumn&gt;.ClearItems()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.removeitem">ObservableCollection&lt;DataGridColumn&gt;.RemoveItem(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.moveitem">ObservableCollection&lt;DataGridColumn&gt;.MoveItem(int, int)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.onpropertychanged">ObservableCollection&lt;DataGridColumn&gt;.OnPropertyChanged(PropertyChangedEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.blockreentrancy">ObservableCollection&lt;DataGridColumn&gt;.BlockReentrancy()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.checkreentrancy">ObservableCollection&lt;DataGridColumn&gt;.CheckReentrancy()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.collectionchanged">ObservableCollection&lt;DataGridColumn&gt;.CollectionChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1.propertychanged">ObservableCollection&lt;DataGridColumn&gt;.PropertyChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.add">Collection&lt;DataGridColumn&gt;.Add(DataGridColumn)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.clear">Collection&lt;DataGridColumn&gt;.Clear()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.copyto">Collection&lt;DataGridColumn&gt;.CopyTo(DataGridColumn[], int)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.contains">Collection&lt;DataGridColumn&gt;.Contains(DataGridColumn)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.getenumerator">Collection&lt;DataGridColumn&gt;.GetEnumerator()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.indexof">Collection&lt;DataGridColumn&gt;.IndexOf(DataGridColumn)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.insert">Collection&lt;DataGridColumn&gt;.Insert(int, DataGridColumn)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.remove">Collection&lt;DataGridColumn&gt;.Remove(DataGridColumn)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.removeat">Collection&lt;DataGridColumn&gt;.RemoveAt(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.count">Collection&lt;DataGridColumn&gt;.Count</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.collection-1.items">Collection&lt;DataGridColumn&gt;.Items</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">Collection&lt;DataGridColumn&gt;.this[int]</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_InsertItem_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.InsertItem*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_InsertItem_System_Int32_EmptyKeys_UserInterface_Controls_DataGridColumn_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.InsertItem(System.Int32,EmptyKeys.UserInterface.Controls.DataGridColumn)">
+  InsertItem(int, DataGridColumn)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Inserts the item.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void InsertItem(int index, DataGridColumn item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The index.</p>
+</dd>
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a></dt>
+    <dd><p>The item.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_OnCollectionChanged_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.OnCollectionChanged*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_OnCollectionChanged_System_Collections_Specialized_NotifyCollectionChangedEventArgs_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs)">
+  OnCollectionChanged(NotifyCollectionChangedEventArgs)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Raises the <span class="xref">CollectionChanged</span> event.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnCollectionChanged(NotifyCollectionChangedEventArgs e)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.specialized.notifycollectionchangedeventargs">NotifyCollectionChangedEventArgs</a></dt>
+    <dd><p>The <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.specialized.notifycollectionchangedeventargs">NotifyCollectionChangedEventArgs</a> instance containing the event data.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_SetItem_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.SetItem*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_DataGridColumnCollection_SetItem_System_Int32_EmptyKeys_UserInterface_Controls_DataGridColumn_" data-uid="EmptyKeys.UserInterface.Controls.DataGridColumnCollection.SetItem(System.Int32,EmptyKeys.UserInterface.Controls.DataGridColumn)">
+  SetItem(int, DataGridColumn)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the item.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void SetItem(int index, DataGridColumn item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The index.</p>
+</dd>
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Controls.DataGridColumn.html">DataGridColumn</a></dt>
+    <dd><p>The item.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

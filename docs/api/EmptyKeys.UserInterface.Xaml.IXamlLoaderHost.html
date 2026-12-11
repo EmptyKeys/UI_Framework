@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IXamlLoaderHost | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IXamlLoaderHost | Empty Keys UI ">
+      
+      <meta name="description" content="What the application allows the markup loaded by  to use: its own types, the shared resource dictionaries, the image files and the properties bindings reach.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost" class="text-break">
+Interface IXamlLoaderHost  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Xaml.html">Xaml</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>What the application allows the markup loaded by <a class="xref" href="EmptyKeys.UserInterface.Xaml.XamlLoader.html">XamlLoader</a> to use: its own types, the shared
+resource dictionaries, the image files and the properties bindings reach.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface IXamlLoaderHost</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_Types_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.Types*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_Types" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.Types">
+  Types
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the application types the markup may name, create and write as values; null when it may use none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">XamlTypeCatalog Types { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Xaml.XamlTypeCatalog.html">XamlTypeCatalog</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_GetImageAsset_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.GetImageAsset*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_GetImageAsset_System_String_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.GetImageAsset(System.String)">
+  GetImageAsset(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the texture asset for an image path written in the markup.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">string GetImageAsset(string path)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The path without leading separators.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The asset name the image loads, or null when the path is not allowed; the loader reports an error.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_GetResourceDictionary_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.GetResourceDictionary*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_GetResourceDictionary_System_String_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.GetResourceDictionary(System.String)">
+  GetResourceDictionary(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the dictionary a ResourceDictionary with this Source merges.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ResourceDictionary GetResourceDictionary(string source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The Source value as written in the markup.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a></dt>
+    <dd><p>The dictionary, or null when the source is unknown; the loader reports an error.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_IsBindingPropertyAllowed_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.IsBindingPropertyAllowed*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Xaml_IXamlLoaderHost_IsBindingPropertyAllowed_System_Type_System_String_" data-uid="EmptyKeys.UserInterface.Xaml.IXamlLoaderHost.IsBindingPropertyAllowed(System.Type,System.String)">
+  IsBindingPropertyAllowed(Type, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets whether a binding may read and write the property of the source, a ChangePropertyAction may set it, or
+a CallMethodAction may call the method of that name. It is called while bindings update and when an action
+runs, with the type of the actual object.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">bool IsBindingPropertyAllowed(Type sourceType, string propertyName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sourceType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a></dt>
+    <dd><p>The type of the source or target object.</p>
+</dd>
+    <dt><code>propertyName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The property name in the binding path, or the property or method name of the action.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True when allowed; a rejected property leaves the binding unresolved, a rejected action does nothing.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

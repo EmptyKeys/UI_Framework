@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class InputMap | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class InputMap | Empty Keys UI ">
+      
+      <meta name="description" content="Maps the actions of the controls () to the input gestures that trigger them. The map is the value of the inherited attached property : set on a root it applies to every element of the root, in a style to the elements of the style, on an element to the element and its subtree. A map holds gestures only for the actions set on it and takes the gestures of the other actions from the map it is based on. A map is changed in place: the controls use the new gestures with the next input.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Input.InputMap">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Input_InputMap" data-uid="EmptyKeys.UserInterface.Input.InputMap" class="text-break">
+Class InputMap  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Input.html">Input</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Maps the actions of the controls (<a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a>) to the input gestures that trigger them. The map
+is the value of the inherited attached property <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_MapProperty">MapProperty</a>: set on a root it applies to every
+element of the root, in a style to the elements of the style, on an element to the element and its subtree.
+A map holds gestures only for the actions set on it and takes the gestures of the other actions from the map it
+is based on. A map is changed in place: the controls use the new gestures with the next input.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class InputMap</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">InputMap</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap__ctor_" data-uid="EmptyKeys.UserInterface.Input.InputMap.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap__ctor" data-uid="EmptyKeys.UserInterface.Input.InputMap.#ctor">
+  InputMap()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a> class based on <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_Default">Default</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public InputMap()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap__ctor_" data-uid="EmptyKeys.UserInterface.Input.InputMap.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap__ctor_EmptyKeys_UserInterface_Input_InputMap_" data-uid="EmptyKeys.UserInterface.Input.InputMap.#ctor(EmptyKeys.UserInterface.Input.InputMap)">
+  InputMap(InputMap)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public InputMap(InputMap basedOn)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>basedOn</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a></dt>
+    <dd><p>The map that gives the gestures of the actions this map does not set.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_MapProperty" data-uid="EmptyKeys.UserInterface.Input.InputMap.MapProperty">
+  MapProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The map of an element, inherited by its subtree. The default value is <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_Default">Default</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty MapProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_BasedOn_" data-uid="EmptyKeys.UserInterface.Input.InputMap.BasedOn*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_BasedOn" data-uid="EmptyKeys.UserInterface.Input.InputMap.BasedOn">
+  BasedOn
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the map that gives the gestures of the actions this map does not set; null for <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_Default">Default</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public InputMap BasedOn { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_Default_" data-uid="EmptyKeys.UserInterface.Input.InputMap.Default*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_Default" data-uid="EmptyKeys.UserInterface.Input.InputMap.Default">
+  Default
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the map of the default gestures. It cannot be changed: an application that wants other gestures sets
+its own map on its roots.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static InputMap Default { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_AddGesture_" data-uid="EmptyKeys.UserInterface.Input.InputMap.AddGesture*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_AddGesture_EmptyKeys_UserInterface_Input_InputAction_EmptyKeys_UserInterface_Input_InputGesture_" data-uid="EmptyKeys.UserInterface.Input.InputMap.AddGesture(EmptyKeys.UserInterface.Input.InputAction,EmptyKeys.UserInterface.Input.InputGesture)">
+  AddGesture(InputAction, InputGesture)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds a gesture to the gestures the action has in this map. An action that has no gestures of its own in
+this map starts with none: the gestures of the map it is based on no longer apply to it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddGesture(InputAction action, InputGesture gesture)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+    <dt><code>gesture</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputGesture.html">InputGesture</a></dt>
+    <dd><p>The gesture.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_GetGestures_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetGestures*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_GetGestures_EmptyKeys_UserInterface_Input_InputAction_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetGestures(EmptyKeys.UserInterface.Input.InputAction)">
+  GetGestures(InputAction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the gestures of the action: its own, or the ones of the map it is based on.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IList&lt;InputGesture&gt; GetGestures(InputAction action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1">IList</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Input.InputGesture.html">InputGesture</a>&gt;</dt>
+    <dd><p>A read only list of the gestures; empty when the action has no input.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_GetHintOrder_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetHintOrder*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_GetHintOrder_EmptyKeys_UserInterface_Input_InputAction_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetHintOrder(EmptyKeys.UserInterface.Input.InputAction)">
+  GetHintOrder(InputAction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the order of the action in a hint bar, with its label (0 without one).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetHintOrder(InputAction action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The order.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_GetHintText_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetHintText*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_GetHintText_EmptyKeys_UserInterface_Input_InputAction_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetHintText(EmptyKeys.UserInterface.Input.InputAction)">
+  GetHintText(InputAction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the label of the action in a hint bar: its own, else the one of the map it is based on. A label set by
+<a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_SetHintResource_EmptyKeys_UserInterface_Input_InputAction_System_Object_System_Int32_">SetHintResource(InputAction, object, int)</a> needs the element it is looked up from, here it is null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetHintText(InputAction action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The label, null when the action has none.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_GetMap_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetMap*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_GetMap_EmptyKeys_UserInterface_DependencyObject_" data-uid="EmptyKeys.UserInterface.Input.InputMap.GetMap(EmptyKeys.UserInterface.DependencyObject)">
+  GetMap(DependencyObject)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the map of the element: its own, or the one it inherits.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static InputMap GetMap(DependencyObject obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></dt>
+    <dd><p>The element.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a></dt>
+    <dd><p>The map; <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_Default">Default</a> when no map is set.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_IsHeld_" data-uid="EmptyKeys.UserInterface.Input.InputMap.IsHeld*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_IsHeld_EmptyKeys_UserInterface_Input_InputAction_EmptyKeys_UserInterface_Input_InputEventArgs_" data-uid="EmptyKeys.UserInterface.Input.InputMap.IsHeld(EmptyKeys.UserInterface.Input.InputAction,EmptyKeys.UserInterface.Input.InputEventArgs)">
+  IsHeld(InputAction, InputEventArgs)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether the input of a gesture of the action is held in the state of the gamepad
+that raised the input event: a button that is down, a trigger pulled at least halfway. Used for the actions
+that change what another input does, like <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_SelectToggleModifier">SelectToggleModifier</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsHeld(InputAction action, InputEventArgs e)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+    <dt><code>e</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputEventArgs.html">InputEventArgs</a></dt>
+    <dd><p>The input event; only a gamepad event has a gamepad state.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> when the input of a gesture of the action is held.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_Matches_" data-uid="EmptyKeys.UserInterface.Input.InputMap.Matches*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_Matches_EmptyKeys_UserInterface_Input_InputAction_EmptyKeys_UserInterface_UIElement_EmptyKeys_UserInterface_Input_InputEventArgs_" data-uid="EmptyKeys.UserInterface.Input.InputMap.Matches(EmptyKeys.UserInterface.Input.InputAction,EmptyKeys.UserInterface.UIElement,EmptyKeys.UserInterface.Input.InputEventArgs)">
+  Matches(InputAction, UIElement, InputEventArgs)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether a gesture of the action matches the input event.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Matches(InputAction action, UIElement element, InputEventArgs e)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+    <dt><code>element</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The element that handles the event.</p>
+</dd>
+    <dt><code>e</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputEventArgs.html">InputEventArgs</a></dt>
+    <dd><p>The input event.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> when a gesture of the action matches the event.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_ResetGestures_" data-uid="EmptyKeys.UserInterface.Input.InputMap.ResetGestures*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_ResetGestures_EmptyKeys_UserInterface_Input_InputAction_" data-uid="EmptyKeys.UserInterface.Input.InputMap.ResetGestures(EmptyKeys.UserInterface.Input.InputAction)">
+  ResetGestures(InputAction)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes the gestures of the action from this map: the action has the gestures of the map it is based on
+again.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ResetGestures(InputAction action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_SetGestures_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetGestures*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_SetGestures_EmptyKeys_UserInterface_Input_InputAction_EmptyKeys_UserInterface_Input_InputGesture___" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetGestures(EmptyKeys.UserInterface.Input.InputAction,EmptyKeys.UserInterface.Input.InputGesture[])">
+  SetGestures(InputAction, params InputGesture[])
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the gestures of the action in this map. With no gestures the action has no input.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetGestures(InputAction action, params InputGesture[] gestures)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+    <dt><code>gestures</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputGesture.html">InputGesture</a>[]</dt>
+    <dd><p>The gestures.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_SetHint_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetHint*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_SetHint_EmptyKeys_UserInterface_Input_InputAction_System_String_System_Int32_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetHint(EmptyKeys.UserInterface.Input.InputAction,System.String,System.Int32)">
+  SetHint(InputAction, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the label and the order of the action in a hint bar (<a class="xref" href="EmptyKeys.UserInterface.Controls.HintBar.html">HintBar</a>): a control that
+takes the action now shows it with the label. A null text shows the action in no hint bar. Without a label
+of its own the action has the label of the map it is based on. The default map labels only the actions of the
+on-screen keyboard, with the string resources CommonResourceKeys.VirtualKeyboard*HintKey of the themes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetHint(InputAction action, string text, int order = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The label, null for none.</p>
+</dd>
+    <dt><code>order</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The place in the bar: lower first.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_SetHintResource_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetHintResource*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_SetHintResource_EmptyKeys_UserInterface_Input_InputAction_System_Object_System_Int32_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetHintResource(EmptyKeys.UserInterface.Input.InputAction,System.Object,System.Int32)">
+  SetHintResource(InputAction, object, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the label of the action in a hint bar to the string resource with the key, and its order. The resource
+is looked up from the element that takes the action each time a hint bar collects its hints, so a changed
+resource shows with the next refresh, and elements with other resources show other labels. Otherwise it is
+like <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html#EmptyKeys_UserInterface_Input_InputMap_SetHint_EmptyKeys_UserInterface_Input_InputAction_System_String_System_Int32_">SetHint(InputAction, string, int)</a>; an action whose resource is not found has no label.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetHintResource(InputAction action, object resourceKey, int order = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a></dt>
+    <dd><p>The action.</p>
+</dd>
+    <dt><code>resourceKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The key of the label resource.</p>
+</dd>
+    <dt><code>order</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The place in the bar: lower first.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_InputMap_SetMap_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetMap*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_InputMap_SetMap_EmptyKeys_UserInterface_DependencyObject_EmptyKeys_UserInterface_Input_InputMap_" data-uid="EmptyKeys.UserInterface.Input.InputMap.SetMap(EmptyKeys.UserInterface.DependencyObject,EmptyKeys.UserInterface.Input.InputMap)">
+  SetMap(DependencyObject, InputMap)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the map of the element and its subtree.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void SetMap(DependencyObject obj, InputMap value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></dt>
+    <dd><p>The element.</p>
+</dd>
+    <dt><code>value</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a></dt>
+    <dd><p>The map.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,150 +1,248 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class TextBox
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class TextBox
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class TextBox | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class TextBox | Empty Keys UI ">
+      
+      <meta name="description" content="Implements control so user can draw or edit text">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
-          </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.Controls.TextBox">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_Controls_TextBox" data-uid="EmptyKeys.UserInterface.Controls.TextBox" class="text-break">Class TextBox
+
+        <article data-uid="EmptyKeys.UserInterface.Controls.TextBox">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Controls_TextBox" data-uid="EmptyKeys.UserInterface.Controls.TextBox" class="text-break">
+Class TextBox  
   </h1>
-  <div class="markdown level0 summary"><p>Implements control so user can draw or edit text</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
-    <div class="level2"><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></div>
-    <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html">Control</a></div>
-    <div class="level4"><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html">TextBoxBase</a></div>
-    <div class="level5"><span class="xref">TextBox</span></div>
-      <div class="level6"><a class="xref" href="EmptyKeys.UserInterface.Controls.NumericTextBox.html">NumericTextBox</a></div>
-      <div class="level6"><a class="xref" href="EmptyKeys.UserInterface.Controls.PasswordBox.html">PasswordBox</a></div>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Controls.html">Controls</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
   </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
+
+  <div class="markdown summary"><p>Implements control so user can draw or edit text</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class TextBox : TextBoxBase</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html">DispatcherObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html">Control</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html">TextBoxBase</a></div>
+      <div><span class="xref">TextBox</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Controls.NumericTextBox.html">NumericTextBox</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Controls.PasswordBox.html">PasswordBox</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_ContentElementName">TextBoxBase.ContentElementName</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_ContentHostName">TextBoxBase.ContentHostName</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsReadOnlyProperty">TextBoxBase.IsReadOnlyProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsReadOnly">TextBoxBase.IsReadOnly</a>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsComposingProperty">TextBoxBase.IsComposingProperty</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_HorizontalScrollBarVisibilityProperty">TextBoxBase.HorizontalScrollBarVisibilityProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_HorizontalScrollBarVisibility">TextBoxBase.HorizontalScrollBarVisibility</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_VerticalScrollBarVisibilityProperty">TextBoxBase.VerticalScrollBarVisibilityProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_VerticalScrollBarVisibility">TextBoxBase.VerticalScrollBarVisibility</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_CaretBrushProperty">TextBoxBase.CaretBrushProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_CaretBrush">TextBoxBase.CaretBrush</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_TextAlignmentProperty">TextBoxBase.TextAlignmentProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_TextAlignment">TextBoxBase.TextAlignment</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectionBrushProperty">TextBoxBase.SelectionBrushProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectionBrush">TextBoxBase.SelectionBrush</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectionOpacityProperty">TextBoxBase.SelectionOpacityProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectionOpacity">TextBoxBase.SelectionOpacity</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsUndoEnabledProperty">TextBoxBase.IsUndoEnabledProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsUndoEnabled">TextBoxBase.IsUndoEnabled</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_UndoLimitProperty">TextBoxBase.UndoLimitProperty</a>
     </div>
     <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_AcceptsReturnProperty">TextBoxBase.AcceptsReturnProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_AcceptsTabProperty">TextBoxBase.AcceptsTabProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_ArrangeOverride_EmptyKeys_UserInterface_Size_">TextBoxBase.ArrangeOverride(Size)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnApplyTemplate">TextBoxBase.OnApplyTemplate()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">TextBoxBase.OnPropertyChanged(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectAll">TextBoxBase.SelectAll()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnTextInput_EmptyKeys_UserInterface_Input_TextInputEventArgs_">TextBoxBase.OnTextInput(TextInputEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseDown_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">TextBoxBase.OnMouseDown(MouseButtonEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseMove_System_Object_EmptyKeys_UserInterface_Input_MouseEventArgs_">TextBoxBase.OnMouseMove(object, MouseEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseUp_System_Object_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">TextBoxBase.OnMouseUp(object, MouseButtonEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnTouchDown_EmptyKeys_UserInterface_Input_TouchEventArgs_">TextBoxBase.OnTouchDown(TouchEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnLostFocus_System_Object_EmptyKeys_UserInterface_RoutedEventArgs_">TextBoxBase.OnLostFocus(object, RoutedEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnDraw_EmptyKeys_UserInterface_Renderers_Renderer_System_Double_System_Single_">TextBoxBase.OnDraw(Renderer, double, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsReadOnly">TextBoxBase.IsReadOnly</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsComposing">TextBoxBase.IsComposing</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_HorizontalScrollBarVisibility">TextBoxBase.HorizontalScrollBarVisibility</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_VerticalScrollBarVisibility">TextBoxBase.VerticalScrollBarVisibility</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_CaretBrush">TextBoxBase.CaretBrush</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_TextAlignment">TextBoxBase.TextAlignment</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectionBrush">TextBoxBase.SelectionBrush</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectionOpacity">TextBoxBase.SelectionOpacity</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_IsUndoEnabled">TextBoxBase.IsUndoEnabled</a>
+    </div>
+    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_UndoLimit">TextBoxBase.UndoLimit</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_AcceptsReturn">TextBoxBase.AcceptsReturn</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_AcceptsTab">TextBoxBase.AcceptsTab</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_ExtentWidth">TextBoxBase.ExtentWidth</a>
@@ -165,145 +263,115 @@
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_VerticalOffset">TextBoxBase.VerticalOffset</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnApplyTemplate">TextBoxBase.OnApplyTemplate()</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_SelectAll">TextBoxBase.SelectAll()</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnKeyDown_EmptyKeys_UserInterface_Input_KeyEventArgs_">TextBoxBase.OnKeyDown(KeyEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseDown_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">TextBoxBase.OnMouseDown(MouseButtonEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseDoubleClick_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">TextBoxBase.OnMouseDoubleClick(MouseButtonEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseMove_System_Object_EmptyKeys_UserInterface_Input_MouseEventArgs_">TextBoxBase.OnMouseMove(Object, MouseEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnMouseUp_System_Object_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">TextBoxBase.OnMouseUp(Object, MouseButtonEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnTouchDown_EmptyKeys_UserInterface_Input_TouchEventArgs_">TextBoxBase.OnTouchDown(TouchEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnLostFocus_System_Object_EmptyKeys_UserInterface_RoutedEventArgs_">TextBoxBase.OnLostFocus(Object, RoutedEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_OnDraw_EmptyKeys_UserInterface_Renderers_Renderer_System_Double_System_Single_">TextBoxBase.OnDraw(Renderer, Double, Single)</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BackgroundProperty">Control.BackgroundProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Background">Control.Background</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BorderBrushProperty">Control.BorderBrushProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BorderBrush">Control.BorderBrush</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BorderThicknessProperty">Control.BorderThicknessProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BorderThickness">Control.BorderThickness</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_ForegroundProperty">Control.ForegroundProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Foreground">Control.Foreground</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontProperty">Control.FontProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Font">Control.Font</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontFamilyProperty">Control.FontFamilyProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontFamily">Control.FontFamily</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontSizeProperty">Control.FontSizeProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontSize">Control.FontSize</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontStyleProperty">Control.FontStyleProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontStyle">Control.FontStyle</a>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontWeightProperty">Control.FontWeightProperty</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_PaddingProperty">Control.PaddingProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Padding">Control.Padding</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_TabIndexProperty">Control.TabIndexProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_TabIndex">Control.TabIndex</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_IsTabStopProperty">Control.IsTabStopProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_IsTabStop">Control.IsTabStop</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_TemplateProperty">Control.TemplateProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Template">Control.Template</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_HorizontalContentAlignmentProperty">Control.HorizontalContentAlignmentProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_HorizontalContentAlignment">Control.HorizontalContentAlignment</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_VerticalContentAlignmentProperty">Control.VerticalContentAlignmentProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_VerticalContentAlignment">Control.VerticalContentAlignment</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_PreviewMouseDoubleClickEvent">Control.PreviewMouseDoubleClickEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_PreviewMouseDoubleClick">Control.PreviewMouseDoubleClick</a>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_MouseDoubleClickEvent">Control.MouseDoubleClickEvent</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_OnPreviewMouseDoubleClick_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_MouseDoubleClickEvent">Control.MouseDoubleClickEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_MouseDoubleClick">Control.MouseDoubleClick</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_MeasureOverride_EmptyKeys_UserInterface_Size_">Control.MeasureOverride(Size)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_ArrangeOverride_EmptyKeys_UserInterface_Size_">Control.ArrangeOverride(Size)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">Control.OnPropertyChanged(DependencyProperty)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_OnMouseDoubleClick_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">Control.OnMouseDoubleClick(MouseButtonEventArgs)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_InvalidateIsEnabledOnChildren">Control.InvalidateIsEnabledOnChildren()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Background">Control.Background</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BorderBrush">Control.BorderBrush</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_BorderThickness">Control.BorderThickness</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Foreground">Control.Foreground</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Font">Control.Font</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontFamily">Control.FontFamily</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontSize">Control.FontSize</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontStyle">Control.FontStyle</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_FontWeight">Control.FontWeight</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Padding">Control.Padding</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_TabIndex">Control.TabIndex</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_IsTabStop">Control.IsTabStop</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_Template">Control.Template</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_HorizontalContentAlignment">Control.HorizontalContentAlignment</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_VerticalContentAlignment">Control.VerticalContentAlignment</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_PreviewMouseDoubleClick">Control.PreviewMouseDoubleClick</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Controls.Control.html#EmptyKeys_UserInterface_Controls_Control_MouseDoubleClick">Control.MouseDoubleClick</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_visualOffset">UIElement.visualOffset</a>
@@ -318,523 +386,280 @@
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_needsClipBounds">UIElement.needsClipBounds</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DesiredSize">UIElement.DesiredSize</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderSize">UIElement.RenderSize</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DeviceRenderSize">UIElement.DeviceRenderSize</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VisualOffset">UIElement.VisualOffset</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VisualPosition">UIElement.VisualPosition</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderPosition">UIElement.RenderPosition</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Parent">UIElement.Parent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ActualHeight">UIElement.ActualHeight</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ActualWidth">UIElement.ActualWidth</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsLoaded">UIElement.IsLoaded</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TemplatedParent">UIElement.TemplatedParent</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_NameProperty">UIElement.NameProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Name">UIElement.Name</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_HorizontalAlignmentProperty">UIElement.HorizontalAlignmentProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_HorizontalAlignment">UIElement.HorizontalAlignment</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VerticalAlignmentProperty">UIElement.VerticalAlignmentProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VerticalAlignment">UIElement.VerticalAlignment</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VisibilityProperty">UIElement.VisibilityProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Visibility">UIElement.Visibility</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MarginProperty">UIElement.MarginProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Margin">UIElement.Margin</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_HeightProperty">UIElement.HeightProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Height">UIElement.Height</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MaxHeightProperty">UIElement.MaxHeightProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MaxHeight">UIElement.MaxHeight</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MinHeightProperty">UIElement.MinHeightProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MinHeight">UIElement.MinHeight</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_WidthProperty">UIElement.WidthProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Width">UIElement.Width</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MaxWidthProperty">UIElement.MaxWidthProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MaxWidth">UIElement.MaxWidth</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MinWidthProperty">UIElement.MinWidthProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MinWidth">UIElement.MinWidth</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TagProperty">UIElement.TagProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Tag">UIElement.Tag</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabledProperty">UIElement.IsEnabledProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabledCoerceValue">UIElement.IsEnabledCoerceValue</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabled">UIElement.IsEnabled</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseOverProperty">UIElement.IsMouseOverProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseOver">UIElement.IsMouseOver</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseCapturedProperty">UIElement.IsMouseCapturedProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseCaptured">UIElement.IsMouseCaptured</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsTouchCapturedProperty">UIElement.IsTouchCapturedProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsTouchCaptured">UIElement.IsTouchCaptured</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsKeyboardFocusedProperty">UIElement.IsKeyboardFocusedProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsKeyboardFocused">UIElement.IsKeyboardFocused</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_StyleProperty">UIElement.StyleProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Style">UIElement.Style</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DataContextProperty">UIElement.DataContextProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DataContext">UIElement.DataContext</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsFocusedProperty">UIElement.IsFocusedProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsFocused">UIElement.IsFocused</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_FocusableProperty">UIElement.FocusableProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Focusable">UIElement.Focusable</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsHitTestVisibleProperty">UIElement.IsHitTestVisibleProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsHitTestVisible">UIElement.IsHitTestVisible</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ClipToBoundsProperty">UIElement.ClipToBoundsProperty</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_SnapsToDevicePixelsProperty">UIElement.SnapsToDevicePixelsProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_SnapsToDevicePixels">UIElement.SnapsToDevicePixels</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_UseLayoutRoundingProperty">UIElement.UseLayoutRoundingProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_UseLayoutRounding">UIElement.UseLayoutRounding</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OpacityProperty">UIElement.OpacityProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Opacity">UIElement.Opacity</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderTransformProperty">UIElement.RenderTransformProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMeasureValid">UIElement.IsMeasureValid</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsArrangeValid">UIElement.IsArrangeValid</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Resources">UIElement.Resources</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_InputBindings">UIElement.InputBindings</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderTransformOriginProperty">UIElement.RenderTransformOriginProperty</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ToolTipProperty">UIElement.ToolTipProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ToolTip">UIElement.ToolTip</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ContextMenuProperty">UIElement.ContextMenuProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Triggers">UIElement.Triggers</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ContextMenuOpeningEvent">UIElement.ContextMenuOpeningEvent</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ContextMenuClosingEvent">UIElement.ContextMenuClosingEvent</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_CursorTypeProperty">UIElement.CursorTypeProperty</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_CursorType">UIElement.CursorType</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_EffectProperty">UIElement.EffectProperty</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Effect">UIElement.Effect</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DataContextChanged">UIElement.DataContextChanged</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabledChanged">UIElement.IsEnabledChanged</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseCapturedChanged">UIElement.IsMouseCapturedChanged</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VisibleEvent">UIElement.VisibleEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Visible">UIElement.Visible</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_HiddenEvent">UIElement.HiddenEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Hidden">UIElement.Hidden</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_CollapsedEvent">UIElement.CollapsedEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Collapsed">UIElement.Collapsed</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_LoadedEvent">UIElement.LoadedEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Loaded">UIElement.Loaded</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_UnloadedEvent">UIElement.UnloadedEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Unloaded">UIElement.Unloaded</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseDownEvent">UIElement.MouseDownEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseDown">UIElement.MouseDown</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseDownEvent">UIElement.PreviewMouseDownEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseDown">UIElement.PreviewMouseDown</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseUpEvent">UIElement.MouseUpEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseUp">UIElement.MouseUp</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseUpEvent">UIElement.PreviewMouseUpEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseUp">UIElement.PreviewMouseUp</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseWheelEvent">UIElement.PreviewMouseWheelEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseWheel">UIElement.PreviewMouseWheel</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseWheelEvent">UIElement.MouseWheelEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseWheel">UIElement.MouseWheel</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseMoveEvent">UIElement.MouseMoveEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseMove">UIElement.MouseMove</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseMoveEvent">UIElement.PreviewMouseMoveEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseMove">UIElement.PreviewMouseMove</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseEnterEvent">UIElement.MouseEnterEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseEnter">UIElement.MouseEnter</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseLeaveEvent">UIElement.MouseLeaveEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseLeave">UIElement.MouseLeave</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewKeyDownEvent">UIElement.PreviewKeyDownEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewKeyDown">UIElement.PreviewKeyDown</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_KeyDownEvent">UIElement.KeyDownEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_KeyDown">UIElement.KeyDown</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewKeyUpEvent">UIElement.PreviewKeyUpEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewKeyUp">UIElement.PreviewKeyUp</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_KeyUpEvent">UIElement.KeyUpEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_KeyUp">UIElement.KeyUp</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTextInputEvent">UIElement.PreviewTextInputEvent</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TextInputEvent">UIElement.TextInputEvent</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadDownEvent">UIElement.GamepadDownEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadDown">UIElement.GamepadDown</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadDownEvent">UIElement.PreviewGamepadDownEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadDown">UIElement.PreviewGamepadDown</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadUpEvent">UIElement.GamepadUpEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadUp">UIElement.GamepadUp</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadUpEvent">UIElement.PreviewGamepadUpEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadUp">UIElement.PreviewGamepadUp</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadMoveEvent">UIElement.PreviewGamepadMoveEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadMove">UIElement.PreviewGamepadMove</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadMoveEvent">UIElement.GamepadMoveEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadMove">UIElement.GamepadMove</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadTriggerEvent">UIElement.PreviewGamepadTriggerEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadTrigger">UIElement.PreviewGamepadTrigger</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadTriggerEvent">UIElement.GamepadTriggerEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadTrigger">UIElement.GamepadTrigger</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchDownEvent">UIElement.PreviewTouchDownEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchDown">UIElement.PreviewTouchDown</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchDownEvent">UIElement.TouchDownEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchDown">UIElement.TouchDown</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchUpEvent">UIElement.PreviewTouchUpEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchUp">UIElement.PreviewTouchUp</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchUpEvent">UIElement.TouchUpEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchUp">UIElement.TouchUp</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchMoveEvent">UIElement.PreviewTouchMoveEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchMove">UIElement.PreviewTouchMove</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchMoveEvent">UIElement.TouchMoveEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchMove">UIElement.TouchMove</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchGestureEvent">UIElement.PreviewTouchGestureEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchGesture">UIElement.PreviewTouchGesture</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchGestureEvent">UIElement.TouchGestureEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchGesture">UIElement.TouchGesture</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GotFocusEvent">UIElement.GotFocusEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GotFocus">UIElement.GotFocus</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_LostFocusEvent">UIElement.LostFocusEvent</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_LostFocus">UIElement.LostFocus</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_SizeChangedEvent">UIElement.SizeChangedEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_SizeChanged">UIElement.SizeChanged</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_LayoutUpdated">UIElement.LayoutUpdated</a>
-    </div>
-    <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RequestBringIntoViewEvent">UIElement.RequestBringIntoViewEvent</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RequestBringIntoView">UIElement.RequestBringIntoView</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGotFocus_System_Object_EmptyKeys_UserInterface_RoutedEventArgs_">UIElement.OnGotFocus(object, RoutedEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DpiScaleX">UIElement.DpiScaleX</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseUp_System_Object_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">UIElement.OnPreviewMouseUp(object, MouseButtonEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DpiScaleY">UIElement.DpiScaleY</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseDown_System_Object_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">UIElement.OnPreviewMouseDown(object, MouseButtonEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGotFocus_System_Object_EmptyKeys_UserInterface_RoutedEventArgs_">UIElement.OnGotFocus(Object, RoutedEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadTrigger_System_Object_EmptyKeys_UserInterface_Input_GamepadTriggerEventArgs_">UIElement.OnGamepadTrigger(object, GamepadTriggerEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseUp_System_Object_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">UIElement.OnPreviewMouseUp(Object, MouseButtonEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadTrigger_System_Object_EmptyKeys_UserInterface_Input_GamepadTriggerEventArgs_">UIElement.OnPreviewGamepadTrigger(object, GamepadTriggerEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseDown_System_Object_EmptyKeys_UserInterface_Input_MouseButtonEventArgs_">UIElement.OnPreviewMouseDown(Object, MouseButtonEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadMove_System_Object_EmptyKeys_UserInterface_Input_GamepadMoveEventArgs_">UIElement.OnGamepadMove(object, GamepadMoveEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadTrigger_System_Object_EmptyKeys_UserInterface_Input_GamepadTriggerEventArgs_">UIElement.OnGamepadTrigger(Object, GamepadTriggerEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadMove_System_Object_EmptyKeys_UserInterface_Input_GamepadMoveEventArgs_">UIElement.OnPreviewGamepadMove(object, GamepadMoveEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadTrigger_System_Object_EmptyKeys_UserInterface_Input_GamepadTriggerEventArgs_">UIElement.OnPreviewGamepadTrigger(Object, GamepadTriggerEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadUp_System_Object_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnGamepadUp(object, GamepadButtonEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadMove_System_Object_EmptyKeys_UserInterface_Input_GamepadMoveEventArgs_">UIElement.OnGamepadMove(Object, GamepadMoveEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadUp_System_Object_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnPreviewGamepadUp(object, GamepadButtonEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadMove_System_Object_EmptyKeys_UserInterface_Input_GamepadMoveEventArgs_">UIElement.OnPreviewGamepadMove(Object, GamepadMoveEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadDown_System_Object_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnPreviewGamepadDown(object, GamepadButtonEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadUp_System_Object_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnGamepadUp(Object, GamepadButtonEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnKeyUp_System_Object_EmptyKeys_UserInterface_Input_KeyEventArgs_">UIElement.OnKeyUp(object, KeyEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadUp_System_Object_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnPreviewGamepadUp(Object, GamepadButtonEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewKeyUp_System_Object_EmptyKeys_UserInterface_Input_KeyEventArgs_">UIElement.OnPreviewKeyUp(object, KeyEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewGamepadDown_System_Object_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnPreviewGamepadDown(Object, GamepadButtonEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewKeyDown_System_Object_EmptyKeys_UserInterface_Input_KeyEventArgs_">UIElement.OnPreviewKeyDown(object, KeyEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnKeyUp_System_Object_EmptyKeys_UserInterface_Input_KeyEventArgs_">UIElement.OnKeyUp(Object, KeyEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewTextInput_EmptyKeys_UserInterface_Input_TextInputEventArgs_">UIElement.OnPreviewTextInput(TextInputEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewKeyUp_System_Object_EmptyKeys_UserInterface_Input_KeyEventArgs_">UIElement.OnPreviewKeyUp(Object, KeyEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewKeyDown_System_Object_EmptyKeys_UserInterface_Input_KeyEventArgs_">UIElement.OnPreviewKeyDown(Object, KeyEventArgs)</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseMove_System_Object_EmptyKeys_UserInterface_Input_MouseEventArgs_">UIElement.OnPreviewMouseMove(Object, MouseEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseMove_System_Object_EmptyKeys_UserInterface_Input_MouseEventArgs_">UIElement.OnPreviewMouseMove(object, MouseEventArgs)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnMouseWheel_EmptyKeys_UserInterface_Input_MouseWheelEventArgs_">UIElement.OnMouseWheel(MouseWheelEventArgs)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseWheel_System_Object_EmptyKeys_UserInterface_Input_MouseWheelEventArgs_">UIElement.OnPreviewMouseWheel(Object, MouseWheelEventArgs)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnPreviewMouseWheel_System_Object_EmptyKeys_UserInterface_Input_MouseWheelEventArgs_">UIElement.OnPreviewMouseWheel(object, MouseWheelEventArgs)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnMouseLeave_EmptyKeys_UserInterface_Input_MouseEventArgs_">UIElement.OnMouseLeave(MouseEventArgs)</a>
@@ -876,7 +701,7 @@
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Contains_EmptyKeys_UserInterface_PointF_EmptyKeys_UserInterface_Size_">UIElement.Contains(PointF, Size)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Draw_EmptyKeys_UserInterface_Renderers_Renderer_System_Double_System_Single_">UIElement.Draw(Renderer, Double, Single)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Draw_EmptyKeys_UserInterface_Renderers_Renderer_System_Double_System_Single_">UIElement.Draw(Renderer, double, float)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Measure_EmptyKeys_UserInterface_Size_">UIElement.Measure(Size)</a>
@@ -891,13 +716,16 @@
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_InvalidateArrange">UIElement.InvalidateArrange()</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_FindResource_System_Object_">UIElement.FindResource(Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_FindResource_System_Object_">UIElement.FindResource(object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_AddHandler_EmptyKeys_UserInterface_RoutedEvent_System_Delegate_">UIElement.AddHandler(RoutedEvent, Delegate)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RemoveHandler_EmptyKeys_UserInterface_RoutedEvent_System_Delegate_">UIElement.RemoveHandler(RoutedEvent, Delegate)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_BeginAnimation_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Media_Animation_AnimationTimeline_">UIElement.BeginAnimation(DependencyProperty, AnimationTimeline)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RaiseEvent_EmptyKeys_UserInterface_RoutedEventArgs_">UIElement.RaiseEvent(RoutedEventArgs)</a>
@@ -927,13 +755,313 @@
       <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_BringIntoView">UIElement.BringIntoView()</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_BringIntoView_EmptyKeys_UserInterface_Rect_">UIElement.BringIntoView(Rect)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DesiredSize">UIElement.DesiredSize</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderSize">UIElement.RenderSize</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DeviceRenderSize">UIElement.DeviceRenderSize</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VisualOffset">UIElement.VisualOffset</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VisualPosition">UIElement.VisualPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderPosition">UIElement.RenderPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Parent">UIElement.Parent</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ActualHeight">UIElement.ActualHeight</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ActualWidth">UIElement.ActualWidth</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsLoaded">UIElement.IsLoaded</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TemplatedParent">UIElement.TemplatedParent</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Name">UIElement.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_HorizontalAlignment">UIElement.HorizontalAlignment</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_VerticalAlignment">UIElement.VerticalAlignment</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Visibility">UIElement.Visibility</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Margin">UIElement.Margin</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Height">UIElement.Height</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MaxHeight">UIElement.MaxHeight</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MinHeight">UIElement.MinHeight</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Width">UIElement.Width</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MaxWidth">UIElement.MaxWidth</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MinWidth">UIElement.MinWidth</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Tag">UIElement.Tag</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabledCoerceValue">UIElement.IsEnabledCoerceValue</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabled">UIElement.IsEnabled</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseOver">UIElement.IsMouseOver</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseCaptured">UIElement.IsMouseCaptured</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsTouchCaptured">UIElement.IsTouchCaptured</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsKeyboardFocused">UIElement.IsKeyboardFocused</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Style">UIElement.Style</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DataContext">UIElement.DataContext</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsFocused">UIElement.IsFocused</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Focusable">UIElement.Focusable</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsHitTestVisible">UIElement.IsHitTestVisible</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ClipToBounds">UIElement.ClipToBounds</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_SnapsToDevicePixels">UIElement.SnapsToDevicePixels</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_UseLayoutRounding">UIElement.UseLayoutRounding</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Opacity">UIElement.Opacity</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderTransform">UIElement.RenderTransform</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RenderTransformOrigin">UIElement.RenderTransformOrigin</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMeasureValid">UIElement.IsMeasureValid</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsArrangeValid">UIElement.IsArrangeValid</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsRenderValid">UIElement.IsRenderValid</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Resources">UIElement.Resources</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_InputBindings">UIElement.InputBindings</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_CommandBindings">UIElement.CommandBindings</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ToolTip">UIElement.ToolTip</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ContextMenu">UIElement.ContextMenu</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Triggers">UIElement.Triggers</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_CursorType">UIElement.CursorType</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Effect">UIElement.Effect</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DpiScaleX">UIElement.DpiScaleX</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DpiScaleY">UIElement.DpiScaleY</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ArrangeDependsOnMeasureConstraint">UIElement.ArrangeDependsOnMeasureConstraint</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ContextMenuOpening">UIElement.ContextMenuOpening</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_ContextMenuClosing">UIElement.ContextMenuClosing</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_DataContextChanged">UIElement.DataContextChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsEnabledChanged">UIElement.IsEnabledChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_IsMouseCapturedChanged">UIElement.IsMouseCapturedChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Visible">UIElement.Visible</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Hidden">UIElement.Hidden</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Collapsed">UIElement.Collapsed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Loaded">UIElement.Loaded</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_Unloaded">UIElement.Unloaded</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseDown">UIElement.MouseDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseDown">UIElement.PreviewMouseDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseUp">UIElement.MouseUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseUp">UIElement.PreviewMouseUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseWheel">UIElement.PreviewMouseWheel</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseWheel">UIElement.MouseWheel</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseMove">UIElement.MouseMove</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewMouseMove">UIElement.PreviewMouseMove</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseEnter">UIElement.MouseEnter</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_MouseLeave">UIElement.MouseLeave</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewKeyDown">UIElement.PreviewKeyDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_KeyDown">UIElement.KeyDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewKeyUp">UIElement.PreviewKeyUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_KeyUp">UIElement.KeyUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTextInput">UIElement.PreviewTextInput</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TextInput">UIElement.TextInput</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadDown">UIElement.GamepadDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadDown">UIElement.PreviewGamepadDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadUp">UIElement.GamepadUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadUp">UIElement.PreviewGamepadUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadMove">UIElement.PreviewGamepadMove</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadMove">UIElement.GamepadMove</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewGamepadTrigger">UIElement.PreviewGamepadTrigger</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GamepadTrigger">UIElement.GamepadTrigger</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchDown">UIElement.PreviewTouchDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchDown">UIElement.TouchDown</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchUp">UIElement.PreviewTouchUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchUp">UIElement.TouchUp</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchMove">UIElement.PreviewTouchMove</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchMove">UIElement.TouchMove</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_PreviewTouchGesture">UIElement.PreviewTouchGesture</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_TouchGesture">UIElement.TouchGesture</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_GotFocus">UIElement.GotFocus</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_LostFocus">UIElement.LostFocus</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_SizeChanged">UIElement.SizeChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_LayoutUpdated">UIElement.LayoutUpdated</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_RequestBringIntoView">UIElement.RequestBringIntoView</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetHashCode">DependencyObject.GetHashCode()</a>
@@ -951,7 +1079,7 @@
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetLocalValueEnumerator">DependencyObject.GetLocalValueEnumerator()</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_CoerceValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.CoerceValue(DependencyProperty)</a>
@@ -960,303 +1088,1081 @@
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_Binding_">DependencyObject.SetBinding(DependencyProperty, Binding)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_BindingBase_">DependencyObject.SetBinding(DependencyProperty, BindingBase)</a>
     </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.Controls.html">EmptyKeys.UserInterface.Controls</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_Controls_TextBox_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public class TextBox : TextBoxBase</code></pre>
-  </div>
-  <h3 id="constructors">Constructors
-  </h3>
-  
-  
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_VerifyAccess">DispatcherObject.VerifyAccess()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_Dispatcher">DispatcherObject.Dispatcher</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Controls_TextBox__ctor_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.#ctor*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox__ctor" data-uid="EmptyKeys.UserInterface.Controls.TextBox.#ctor">TextBox()</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox__ctor" data-uid="EmptyKeys.UserInterface.Controls.TextBox.#ctor">
+  TextBox()
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Controls.TextBox.html">TextBox</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public TextBox()</code></pre>
   </div>
-  <h3 id="fields">Fields
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MaxLengthProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLengthProperty">
+  MaxLengthProperty
+  
   </h3>
-  
-  
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_MaxLengthProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLengthProperty">MaxLengthProperty</h4>
+
   <div class="markdown level1 summary"><p>The maximum length property</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public static readonly DependencyProperty MaxLengthProperty</code></pre>
   </div>
-  <h5 class="fieldValue">Field Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MaxLinesProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLinesProperty">
+  MaxLinesProperty
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>The maximum lines property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty MaxLinesProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MinLinesProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MinLinesProperty">
+  MinLinesProperty
   
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_TextProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.TextProperty">TextProperty</h4>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The minimum lines property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty MinLinesProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_TextProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.TextProperty">
+  TextProperty
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>The text property</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public static readonly DependencyProperty TextProperty</code></pre>
   </div>
-  <h5 class="fieldValue">Field Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="properties">Properties
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_TextWrappingProperty" data-uid="EmptyKeys.UserInterface.Controls.TextBox.TextWrappingProperty">
+  TextWrappingProperty
+  
   </h3>
+
+  <div class="markdown level1 summary"><p>The text wrapping property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty TextWrappingProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_CaretIndex_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.CaretIndex*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_CaretIndex" data-uid="EmptyKeys.UserInterface.Controls.TextBox.CaretIndex">
+  CaretIndex
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the caret position as a character index; with a selection it is the selection start, whichever
+end the caret is drawn at. The caret never stands between &quot;\r&quot; and &quot;\n&quot; (an index there moves after them);
+setting it collapses the selection to the caret and scrolls the caret into view. The next Up or Down move
+starts from the X of the new caret position. Setting <a class="xref" href="EmptyKeys.UserInterface.Controls.TextBox.html#EmptyKeys_UserInterface_Controls_TextBox_Text">Text</a> puts the caret at 0.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CaretIndex { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The index of the caret.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_LineCount_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.LineCount*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_LineCount" data-uid="EmptyKeys.UserInterface.Controls.TextBox.LineCount">
+  LineCount
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the number of lines as laid out (wrapped lines count), -1 when the box has no template part that
+shows the text. A text ending with a line break has an empty last line.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int LineCount { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The line count.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Controls_TextBox_MaxLength_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLength*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_MaxLength" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLength">MaxLength</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MaxLength" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLength">
+  MaxLength
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets or sets the maximum length.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public int MaxLength { get; set; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Int32</span></td>
-        <td><p>The maximum length.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The maximum length.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_MaxLines_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLines*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MaxLines" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MaxLines">
+  MaxLines
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the maximum height of the text area in lines, more lines scroll. It is not used when the box
+has a local Height, MinHeight or MaxHeight. Less than <a class="xref" href="EmptyKeys.UserInterface.Controls.TextBox.html#EmptyKeys_UserInterface_Controls_TextBox_MinLines">MinLines</a> uses MinLines. Setting MinLines
+back to 1 and MaxLines back to int.MaxValue removes the limits. Default int.MaxValue.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaxLines { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The maximum lines.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_MinLines_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MinLines*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MinLines" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MinLines">
+  MinLines
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the minimum height of the text area in lines (one line of the font per line). It is not used
+when the box has a local Height, MinHeight or MaxHeight. Default 1, less than 1 throws ArgumentException.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MinLines { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The minimum lines.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Controls_TextBox_SelectedText_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectedText*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_SelectedText" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectedText">SelectedText</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_SelectedText" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectedText">
+  SelectedText
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets the selected text.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public string SelectedText { get; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><p>The selected text.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The selected text.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_SelectionLength_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectionLength*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_SelectionLength" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectionLength">
+  SelectionLength
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the number of selected characters. Setting it keeps the selection start.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SelectionLength { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The length of the selection.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_SelectionStart_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectionStart*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_SelectionStart" data-uid="EmptyKeys.UserInterface.Controls.TextBox.SelectionStart">
+  SelectionStart
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the index of the first selected character (the caret when nothing is selected). Setting it
+keeps the selection length.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SelectionStart { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The selection start.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Controls_TextBox_Text_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Text*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_Text" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Text">Text</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_Text" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Text">
+  Text
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets or sets the text.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public string Text { get; set; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><p>The text.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="methods">Methods
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The text.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_TextWrapping_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.TextWrapping*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_TextWrapping" data-uid="EmptyKeys.UserInterface.Controls.TextBox.TextWrapping">
+  TextWrapping
+  
   </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets how long lines wrap. With Wrap a line breaks after a run of spaces at the width of the text
+area, the spaces stay at the end of the line, a word longer than the line is split between characters; the
+text then never scrolls horizontally, whatever <a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html#EmptyKeys_UserInterface_Controls_Primitives_TextBoxBase_HorizontalScrollBarVisibility">HorizontalScrollBarVisibility</a> is.
+WrapWithOverflow wraps the same way (long words are split too). Default NoWrap.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TextWrapping TextWrapping { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.TextWrapping.html">TextWrapping</a></dt>
+    <dd><p>The text wrapping.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_Clear_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Clear*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_Clear" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Clear">
+  Clear()
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes the whole text, also of a read only text box. It is one undo step: undo brings the text back with
+the selection it had.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Clear()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_GetCharacterIndexFromLineIndex_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetCharacterIndexFromLineIndex*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_GetCharacterIndexFromLineIndex_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetCharacterIndexFromLineIndex(System.Int32)">
+  GetCharacterIndexFromLineIndex(int)
   
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the index of the first character of the line.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetCharacterIndexFromLineIndex(int lineIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lineIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the line.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The character index.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The line does not exist.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_GetInputActions_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetInputActions*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_GetInputActions_System_Collections_Generic_List_EmptyKeys_UserInterface_Input_InputAction__System_Boolean_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetInputActions(System.Collections.Generic.List{EmptyKeys.UserInterface.Input.InputAction},System.Boolean)">
+  GetInputActions(List&lt;InputAction&gt;, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds the input actions (<a class="xref" href="EmptyKeys.UserInterface.Input.InputMap.html">InputMap</a>) the element would take now if their gestures came to it,
+for the hints of the gestures (<a class="xref" href="EmptyKeys.UserInterface.Controls.HintBar.html">HintBar</a>): what its input handlers would do in its
+current state. A control that takes map actions in its own input handlers overrides it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void GetInputActions(List&lt;InputAction&gt; actions, bool preview)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>actions</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html">InputAction</a>&gt;</dt>
+    <dd><p>Receives the actions.</p>
+</dd>
+    <dt><code>preview</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True for the actions the element takes in the preview (tunneling) phase of the input,
+before the elements inside it; false for those it takes when the input bubbles up to it.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_GetLineIndexFromCharacterIndex_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetLineIndexFromCharacterIndex*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_GetLineIndexFromCharacterIndex_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetLineIndexFromCharacterIndex(System.Int32)">
+  GetLineIndexFromCharacterIndex(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the line of the character index; an index where a line wraps is on the lower line, the index after the
+text on the last line.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetLineIndexFromCharacterIndex(int charIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>charIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the character.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The line index, -1 when the box has no template part that shows the text.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The index is outside the text.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_GetLineLength_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetLineLength*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_GetLineLength_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetLineLength(System.Int32)">
+  GetLineLength(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the number of characters of the line with its line break.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetLineLength(int lineIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lineIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the line.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The length of the line.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The line does not exist.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_GetLineText_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetLineText*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_GetLineText_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.GetLineText(System.Int32)">
+  GetLineText(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the text of the line with its line break.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetLineText(int lineIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lineIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the line.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The text of the line.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The line does not exist.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_MeasureOverride_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MeasureOverride*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_MeasureOverride_EmptyKeys_UserInterface_Size_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.MeasureOverride(EmptyKeys.UserInterface.Size)">
+  MeasureOverride(Size)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Measure layout pass: MinLines and MaxLines limit the height of the content host before the template is
+measured.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override Size MeasureOverride(Size availableSize)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>availableSize</code> <a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd><p>available size for element</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Size.html">Size</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Controls_TextBox_OnGamepadDown_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnGamepadDown*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_OnGamepadDown_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnGamepadDown(EmptyKeys.UserInterface.Input.GamepadButtonEventArgs)">OnGamepadDown(GamepadButtonEventArgs)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_OnGamepadDown_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnGamepadDown(EmptyKeys.UserInterface.Input.GamepadButtonEventArgs)">
+  OnGamepadDown(GamepadButtonEventArgs)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Raises the <span class="xref">GamepadDown</span> event.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">protected override void OnGamepadDown(GamepadButtonEventArgs e)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Input.GamepadButtonEventArgs.html">GamepadButtonEventArgs</a></td>
-        <td><span class="parametername">e</span></td>
-        <td><p>The <a class="xref" href="EmptyKeys.UserInterface.Input.GamepadButtonEventArgs.html">GamepadButtonEventArgs</a> instance containing the event data.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.UIElement.html#EmptyKeys_UserInterface_UIElement_OnGamepadDown_EmptyKeys_UserInterface_Input_GamepadButtonEventArgs_">UIElement.OnGamepadDown(GamepadButtonEventArgs)</a></div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="EmptyKeys.UserInterface.Input.GamepadButtonEventArgs.html">GamepadButtonEventArgs</a></dt>
+    <dd><p>The <a class="xref" href="EmptyKeys.UserInterface.Input.GamepadButtonEventArgs.html">GamepadButtonEventArgs</a> instance containing the event data.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_OnKeyDown_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnKeyDown*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_OnKeyDown_EmptyKeys_UserInterface_Input_KeyEventArgs_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnKeyDown(EmptyKeys.UserInterface.Input.KeyEventArgs)">
+  OnKeyDown(KeyEventArgs)
   
-  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Raises the <span class="xref">KeyDown</span> event. Keys type no characters: the typed text comes as
+<span class="xref">TextInput</span>. The keys that type (letters, digits, Space, punctuation, the number pad) without
+Ctrl go no further, so the input actions of the parents do not take them; while an input method takes the
+keys of the box no key goes further. The editing
+keys (caret, selection, delete, clipboard, undo, Enter and Tab) are commands, run before this method; see
+<a class="xref" href="EmptyKeys.UserInterface.Input.EditingCommands.html">EditingCommands</a> and <a class="xref" href="EmptyKeys.UserInterface.Input.ApplicationCommands.html">ApplicationCommands</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnKeyDown(KeyEventArgs e)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <a class="xref" href="EmptyKeys.UserInterface.Input.KeyEventArgs.html">KeyEventArgs</a></dt>
+    <dd><p>The <a class="xref" href="EmptyKeys.UserInterface.Input.KeyEventArgs.html">KeyEventArgs</a> instance containing the event data.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Controls_TextBox_OnTextPropertyChanged_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnTextPropertyChanged*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_OnTextPropertyChanged_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnTextPropertyChanged(System.String,System.String)">OnTextPropertyChanged(String, String)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_OnTextPropertyChanged_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.OnTextPropertyChanged(System.String,System.String)">
+  OnTextPropertyChanged(string, string)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Called when [text property changed].</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">protected virtual void OnTextPropertyChanged(string oldText, string newText)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">oldText</span></td>
-        <td><p>The old text.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">newText</span></td>
-        <td><p>The new text.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>oldText</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The old text.</p>
+</dd>
+    <dt><code>newText</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The new text.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_ScrollToLine_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.ScrollToLine*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_ScrollToLine_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.ScrollToLine(System.Int32)">
+  ScrollToLine(int)
   
-  
-  <a id="EmptyKeys_UserInterface_Controls_TextBox_Select_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Select*"></a>
-  <h4 id="EmptyKeys_UserInterface_Controls_TextBox_Select_System_Int32_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Select(System.Int32,System.Int32)">Select(Int32, Int32)</h4>
-  <div class="markdown level1 summary"><p>Selects a range of the text</p>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Scrolls the line into view by the least amount.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ScrollToLine(int lineIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>lineIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the line.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The line does not exist.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_TextBox_Select_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Select*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_TextBox_Select_System_Int32_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.TextBox.Select(System.Int32,System.Int32)">
+  Select(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Selects a range of the text: the selection stays at start and the caret goes to start + length, both
+clamped to the text and moved out of &quot;\r\n&quot; pairs (forward). A start at the text length puts the caret at
+the end with nothing selected. Negative values are ignored.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public void Select(int start, int length)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Int32</span></td>
-        <td><span class="parametername">start</span></td>
-        <td><p>The start.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.Int32</span></td>
-        <td><span class="parametername">length</span></td>
-        <td><p>The length.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="seealso">See Also</h3>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>start</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The start.</p>
+</dd>
+    <dt><code>length</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The length.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="seealso">See Also</h2>
   <div class="seealso">
       <div><a class="xref" href="EmptyKeys.UserInterface.Controls.Primitives.TextBoxBase.html">TextBoxBase</a></div>
   </div>
+
 </article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
-          </div>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
-        </div>
-      </footer>
-    </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    </footer>
   </body>
 </html>

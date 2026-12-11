@@ -1,106 +1,150 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class Freezable
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class Freezable
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class Freezable | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Freezable | Empty Keys UI ">
+      
+      <meta name="description" content="Implements abstract base of object, which can freeze its data (user can&#39;t change values)">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
-          </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.Freezable">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_Freezable" data-uid="EmptyKeys.UserInterface.Freezable" class="text-break">Class Freezable
+
+        <article data-uid="EmptyKeys.UserInterface.Freezable">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Freezable" data-uid="EmptyKeys.UserInterface.Freezable" class="text-break">
+Class Freezable  
   </h1>
-  <div class="markdown level0 summary"><p>Implements abstract base of object, which can freeze its data (user can't change values)</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
-    <div class="level2"><span class="xref">Freezable</span></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Input.InputBinding.html">InputBinding</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.EasingFunctionBase.html">EasingFunctionBase</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html">Timeline</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Brush.html">Brush</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Effects.Effect.html">Effect</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html">Geometry</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.Imaging.BitmapImage.html">BitmapImage</a></div>
-      <div class="level3"><a class="xref" href="EmptyKeys.UserInterface.Media.SoundSource.html">SoundSource</a></div>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
   </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
+
+  <div class="markdown summary"><p>Implements abstract base of object, which can freeze its data (user can't change values)</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class Freezable : DependencyObject</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html">DispatcherObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
+      <div><span class="xref">Freezable</span></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Input.InputBinding.html">InputBinding</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.EasingFunctionBase.html">EasingFunctionBase</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.KeyFrame-1.html">KeyFrame&lt;T&gt;</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Timeline.html">Timeline</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Brush.html">Brush</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.DashStyle.html">DashStyle</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Drawing.html">Drawing</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Effects.Effect.html">Effect</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Geometry.html">Geometry</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.ImageSource.html">ImageSource</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.PathFigure.html">PathFigure</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.PathSegment.html">PathSegment</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Pen.html">Pen</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.SoundSource.html">SoundSource</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Media.Transform.html">Transform</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
-    </div>
-    <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetHashCode">DependencyObject.GetHashCode()</a>
@@ -118,7 +162,7 @@
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetLocalValueEnumerator">DependencyObject.GetLocalValueEnumerator()</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, object)</a>
     </div>
     <div>
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_CoerceValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.CoerceValue(DependencyProperty)</a>
@@ -127,188 +171,294 @@
       <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_Binding_">DependencyObject.SetBinding(DependencyProperty, Binding)</a>
     </div>
     <div>
-      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, Object)</a>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_BindingBase_">DependencyObject.SetBinding(DependencyProperty, BindingBase)</a>
     </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.html">EmptyKeys.UserInterface</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_Freezable_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public abstract class Freezable : DependencyObject</code></pre>
-  </div>
-  <h3 id="constructors">Constructors
-  </h3>
-  
-  
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_VerifyAccess">DispatcherObject.VerifyAccess()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_Dispatcher">DispatcherObject.Dispatcher</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Freezable__ctor_" data-uid="EmptyKeys.UserInterface.Freezable.#ctor*"></a>
-  <h4 id="EmptyKeys_UserInterface_Freezable__ctor" data-uid="EmptyKeys.UserInterface.Freezable.#ctor">Freezable()</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Freezable__ctor" data-uid="EmptyKeys.UserInterface.Freezable.#ctor">
+  Freezable()
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Freezable.html">Freezable</a> class.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">protected Freezable()</code></pre>
   </div>
-  <h3 id="properties">Properties
-  </h3>
-  
-  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Freezable_IsFrozen_" data-uid="EmptyKeys.UserInterface.Freezable.IsFrozen*"></a>
-  <h4 id="EmptyKeys_UserInterface_Freezable_IsFrozen" data-uid="EmptyKeys.UserInterface.Freezable.IsFrozen">IsFrozen</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Freezable_IsFrozen" data-uid="EmptyKeys.UserInterface.Freezable.IsFrozen">
+  IsFrozen
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets a value indicating whether this instance is frozen.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public bool IsFrozen { get; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td><p><code>true</code> if this instance is frozen; otherwise, <code>false</code>.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> if this instance is frozen; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Freezable_Parent_" data-uid="EmptyKeys.UserInterface.Freezable.Parent*"></a>
-  <h4 id="EmptyKeys_UserInterface_Freezable_Parent" data-uid="EmptyKeys.UserInterface.Freezable.Parent">Parent</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Freezable_Parent" data-uid="EmptyKeys.UserInterface.Freezable.Parent">
+  Parent
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Gets or sets the parent.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public UIElement Parent { get; set; }</code></pre>
   </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></td>
-        <td><p>The parent.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="methods">Methods
-  </h3>
-  
-  
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The parent.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
   <a id="EmptyKeys_UserInterface_Freezable_Freeze_" data-uid="EmptyKeys.UserInterface.Freezable.Freeze*"></a>
-  <h4 id="EmptyKeys_UserInterface_Freezable_Freeze" data-uid="EmptyKeys.UserInterface.Freezable.Freeze">Freeze()</h4>
-  <div class="markdown level1 summary"><p>Freezes this instance.</p>
+
+  <h3 id="EmptyKeys_UserInterface_Freezable_Freeze" data-uid="EmptyKeys.UserInterface.Freezable.Freeze">
+  Freeze()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Freezes this instance and the freezables it contains (FreezeCore).</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public void Freeze()</code></pre>
   </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Freezable_FreezeCore_" data-uid="EmptyKeys.UserInterface.Freezable.FreezeCore*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Freezable_FreezeCore" data-uid="EmptyKeys.UserInterface.Freezable.FreezeCore">
+  FreezeCore()
   
-  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Freezes the freezables this instance contains, like the children of a TransformGroup.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void FreezeCore()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="EmptyKeys_UserInterface_Freezable_OnPropertyChanged_" data-uid="EmptyKeys.UserInterface.Freezable.OnPropertyChanged*"></a>
-  <h4 id="EmptyKeys_UserInterface_Freezable_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_" data-uid="EmptyKeys.UserInterface.Freezable.OnPropertyChanged(EmptyKeys.UserInterface.DependencyProperty)">OnPropertyChanged(DependencyProperty)</h4>
+
+  <h3 id="EmptyKeys_UserInterface_Freezable_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_" data-uid="EmptyKeys.UserInterface.Freezable.OnPropertyChanged(EmptyKeys.UserInterface.DependencyProperty)">
+  OnPropertyChanged(DependencyProperty)
+  
+  </h3>
+
   <div class="markdown level1 summary"><p>Called when [property changed].</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">protected override void OnPropertyChanged(DependencyProperty property)</code></pre>
   </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td><span class="parametername">property</span></td>
-        <td><p>The property.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="overrides">Overrides</h5>
-  <div><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.OnPropertyChanged(DependencyProperty)</a></div>
-  <h3 id="events">Events
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>property</code> <a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd><p>The property.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Freezable_Changed" data-uid="EmptyKeys.UserInterface.Freezable.Changed">
+  Changed
+  
   </h3>
-  
-  
-  <h4 id="EmptyKeys_UserInterface_Freezable_Changed" data-uid="EmptyKeys.UserInterface.Freezable.Changed">Changed</h4>
+
   <div class="markdown level1 summary"><p>Occurs when [changed].</p>
 </div>
   <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
+
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public event FreezablePropertyChanged Changed</code></pre>
   </div>
-  <h5 class="eventType">Event Type</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.FreezablePropertyChanged.html">FreezablePropertyChanged</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.FreezablePropertyChanged.html">FreezablePropertyChanged</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
 </article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
-          </div>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
-        </div>
-      </footer>
-    </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    </footer>
   </body>
 </html>

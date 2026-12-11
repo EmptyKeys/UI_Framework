@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Hyperlink | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Hyperlink | Empty Keys UI ">
+      
+      <meta name="description" content="A link in the text. A click (press and release of the left mouse button over the link) raises  when  is set, then , and then runs . The link does not open anything by itself: a handler of RequestNavigate (on the root it sees every link) or the command opens the URI. Links are used with the mouse only.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Documents.Hyperlink">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Documents_Hyperlink" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink" class="text-break">
+Class Hyperlink  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Documents.html">Documents</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A link in the text. A click (press and release of the left mouse button over the link) raises
+<a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_RequestNavigateEvent">RequestNavigateEvent</a> when <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUri">NavigateUri</a> is set, then <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_ClickEvent">ClickEvent</a>, and
+then runs <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_Command">Command</a>. The link does not open anything by itself: a handler of RequestNavigate (on
+the root it sees every link) or the command opens the URI. Links are used with the mouse only.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Hyperlink : Span, ICommandSource</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html">DispatcherObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html">DependencyObject</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html">TextElement</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Documents.Span.html">Span</a></div>
+      <div><span class="xref">Hyperlink</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Input.ICommandSource.html">ICommandSource</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.Span.html#EmptyKeys_UserInterface_Documents_Span_Inlines">Span.Inlines</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html#EmptyKeys_UserInterface_Documents_Inline_TextDecorationsProperty">Inline.TextDecorationsProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html#EmptyKeys_UserInterface_Documents_Inline_BaselineAlignmentProperty">Inline.BaselineAlignmentProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html#EmptyKeys_UserInterface_Documents_Inline_TextDecorations">Inline.TextDecorations</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html#EmptyKeys_UserInterface_Documents_Inline_BaselineAlignment">Inline.BaselineAlignment</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_ForegroundProperty">TextElement.ForegroundProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_BackgroundProperty">TextElement.BackgroundProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontFamilyProperty">TextElement.FontFamilyProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontSizeProperty">TextElement.FontSizeProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontStyleProperty">TextElement.FontStyleProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontWeightProperty">TextElement.FontWeightProperty</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_AddHandler_EmptyKeys_UserInterface_RoutedEvent_System_Delegate_">TextElement.AddHandler(RoutedEvent, Delegate)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_RemoveHandler_EmptyKeys_UserInterface_RoutedEvent_System_Delegate_">TextElement.RemoveHandler(RoutedEvent, Delegate)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_RaiseEvent_EmptyKeys_UserInterface_RoutedEventArgs_">TextElement.RaiseEvent(RoutedEventArgs)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_OnPropertyChanged_EmptyKeys_UserInterface_DependencyProperty_">TextElement.OnPropertyChanged(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_Foreground">TextElement.Foreground</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_Background">TextElement.Background</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontFamily">TextElement.FontFamily</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontSize">TextElement.FontSize</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontStyle">TextElement.FontStyle</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_FontWeight">TextElement.FontWeight</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Documents.TextElement.html#EmptyKeys_UserInterface_Documents_TextElement_Parent">TextElement.Parent</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_Equals_System_Object_">DependencyObject.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetHashCode">DependencyObject.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_ClearValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.ClearValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.GetValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_ReadLocalValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.ReadLocalValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_GetLocalValueEnumerator">DependencyObject.GetLocalValueEnumerator()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetValue_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetValue(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_CoerceValue_EmptyKeys_UserInterface_DependencyProperty_">DependencyObject.CoerceValue(DependencyProperty)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_Binding_">DependencyObject.SetBinding(DependencyProperty, Binding)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetBinding_EmptyKeys_UserInterface_DependencyProperty_EmptyKeys_UserInterface_Data_BindingBase_">DependencyObject.SetBinding(DependencyProperty, BindingBase)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_SetResourceReference_EmptyKeys_UserInterface_DependencyProperty_System_Object_">DependencyObject.SetResourceReference(DependencyProperty, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_DependencyObjectType">DependencyObject.DependencyObjectType</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.DependencyObject.html#EmptyKeys_UserInterface_DependencyObject_IsSealed">DependencyObject.IsSealed</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_VerifyAccess">DispatcherObject.VerifyAccess()</a>
+    </div>
+    <div>
+      <a class="xref" href="EmptyKeys.UserInterface.Threading.DispatcherObject.html#EmptyKeys_UserInterface_Threading_DispatcherObject_Dispatcher">DispatcherObject.Dispatcher</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="EmptyKeys_UserInterface_Documents_Hyperlink_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>The theme gives the link its color and underline; the color changes while the mouse is over the link and when
+the link is disabled. A disabled link (its own IsEnabled, a disabled text block, or a command that cannot
+execute) does not click.</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink__ctor_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink__ctor" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.#ctor">
+  Hyperlink()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html">Hyperlink</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Hyperlink()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink__ctor_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink__ctor_EmptyKeys_UserInterface_Documents_Inline_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.#ctor(EmptyKeys.UserInterface.Documents.Inline)">
+  Hyperlink(Inline)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html">Hyperlink</a> class with one inline.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Hyperlink(Inline childInline)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>childInline</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd><p>The inline.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_ClickEvent" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.ClickEvent">
+  ClickEvent
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The click event, it bubbles from the link through its spans and the text block.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedEvent ClickEvent</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.RoutedEvent.html">RoutedEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_CommandParameterProperty" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.CommandParameterProperty">
+  CommandParameterProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The command parameter property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty CommandParameterProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_CommandProperty" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.CommandProperty">
+  CommandProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The command property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty CommandProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_IsEnabledProperty" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.IsEnabledProperty">
+  IsEnabledProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The is enabled property. A link is disabled also when its text block is disabled or its command cannot
+execute.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty IsEnabledProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_IsMouseOverProperty" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.IsMouseOverProperty">
+  IsMouseOverProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The is mouse over property, true while the mouse is over the link or the link is pressed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty IsMouseOverProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUriProperty" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.NavigateUriProperty">
+  NavigateUriProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The navigate URI property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty NavigateUriProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_RequestNavigateEvent" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.RequestNavigateEvent">
+  RequestNavigateEvent
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The request navigate event, raised on a click when <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUri">NavigateUri</a> is set, before
+<a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_ClickEvent">ClickEvent</a>. It bubbles from the link through its spans and the text block.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly RoutedEvent RequestNavigateEvent</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.RoutedEvent.html">RoutedEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_TargetNameProperty" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.TargetNameProperty">
+  TargetNameProperty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The target name property</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly DependencyProperty TargetNameProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_Command_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.Command*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_Command" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.Command">
+  Command
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the command run on a click. A command that cannot execute disables the link.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ICommand Command { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.ICommand.html">ICommand</a></dt>
+    <dd><p>The command.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_CommandParameter_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.CommandParameter*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_CommandParameter" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.CommandParameter">
+  CommandParameter
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the command parameter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public object CommandParameter { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The command parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_IsEnabled_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.IsEnabled*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_IsEnabled" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.IsEnabled">
+  IsEnabled
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether the link is enabled. It is false also when the text block is
+disabled or the command cannot execute.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEnabled { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> if the link is enabled; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_IsMouseOver_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.IsMouseOver*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_IsMouseOver" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.IsMouseOver">
+  IsMouseOver
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether the mouse is over the link. It stays true while the link is pressed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsMouseOver { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> if the mouse is over the link; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUri_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.NavigateUri*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUri" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.NavigateUri">
+  NavigateUri
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the URI the link asks to open (<a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_RequestNavigateEvent">RequestNavigateEvent</a>).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Uri NavigateUri { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Uri</span></dt>
+    <dd><p>The navigate URI.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_TargetName_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.TargetName*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_TargetName" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.TargetName">
+  TargetName
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the name of the target to open the URI in, passed to <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_RequestNavigateEvent">RequestNavigateEvent</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string TargetName { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the target.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Documents_Hyperlink_OnClick_" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.OnClick*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_OnClick" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.OnClick">
+  OnClick()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Raises <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_RequestNavigateEvent">RequestNavigateEvent</a> (when <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUri">NavigateUri</a> is set) and
+<a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_ClickEvent">ClickEvent</a>, then runs the command. A handled Click still runs the command.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void OnClick()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_Click" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.Click">
+  Click
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Occurs when the link is clicked.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event RoutedEventHandler Click</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.RoutedEventHandler.html">RoutedEventHandler</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Documents_Hyperlink_RequestNavigate" data-uid="EmptyKeys.UserInterface.Documents.Hyperlink.RequestNavigate">
+  RequestNavigate
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Occurs when the link with a <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_NavigateUri">NavigateUri</a> is clicked, before <a class="xref" href="EmptyKeys.UserInterface.Documents.Hyperlink.html#EmptyKeys_UserInterface_Documents_Hyperlink_Click">Click</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event RequestNavigateEventHandler RequestNavigate</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Documents.RequestNavigateEventHandler.html">RequestNavigateEventHandler</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

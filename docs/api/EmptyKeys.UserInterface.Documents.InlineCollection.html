@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class InlineCollection | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class InlineCollection | Empty Keys UI ">
+      
+      <meta name="description" content="The inlines of a text block or a span. An inline added to the collection inherits the text properties of its owner; an inline is in one collection at a time.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Documents.InlineCollection">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Documents_InlineCollection" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection" class="text-break">
+Class InlineCollection  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Documents.html">Documents</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>The inlines of a text block or a span. An inline added to the collection inherits the text properties of its
+owner; an inline is in one collection at a time.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class InlineCollection : IList&lt;Inline&gt;, ICollection&lt;Inline&gt;, IEnumerable&lt;Inline&gt;, IEnumerable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">InlineCollection</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1">IList</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1">ICollection</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a>&gt;</div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerable">IEnumerable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Count_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Count*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Count" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Count">
+  Count
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the number of inlines.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Count { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_FirstInline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.FirstInline*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_FirstInline" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.FirstInline">
+  FirstInline
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the first inline, null when the collection is empty.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Inline FirstInline { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_IsReadOnly_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.IsReadOnly*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_IsReadOnly" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.IsReadOnly">
+  IsReadOnly
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether the collection is read only, it never is.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsReadOnly { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Item_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Item*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Item_System_Int32_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Item(System.Int32)">
+  this[int]
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the inline at the index.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Inline this[int index] { get; set; }</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The index.</p>
+</dd>
+  </dl>
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_LastInline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.LastInline*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_LastInline" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.LastInline">
+  LastInline
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the last inline, null when the collection is empty.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Inline LastInline { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Add_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Add*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Add_EmptyKeys_UserInterface_Documents_Inline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Add(EmptyKeys.UserInterface.Documents.Inline)">
+  Add(Inline)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds an inline.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Add(Inline item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd><p>The inline.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Add_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Add*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Add_System_String_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Add(System.String)">
+  Add(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds a run with the text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Add(string text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The text.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_AddRange_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.AddRange*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_AddRange_System_Collections_Generic_IEnumerable_EmptyKeys_UserInterface_Documents_Inline__" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.AddRange(System.Collections.Generic.IEnumerable{EmptyKeys.UserInterface.Documents.Inline})">
+  AddRange(IEnumerable&lt;Inline&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds the inlines.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddRange(IEnumerable&lt;Inline&gt; inlines)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>inlines</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a>&gt;</dt>
+    <dd><p>The inlines.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Clear_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Clear*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Clear" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Clear">
+  Clear()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes all inlines.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Clear()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Contains_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Contains*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Contains_EmptyKeys_UserInterface_Documents_Inline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Contains(EmptyKeys.UserInterface.Documents.Inline)">
+  Contains(Inline)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Determines whether the collection contains the inline.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Contains(Inline item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_CopyTo_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.CopyTo*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_CopyTo_EmptyKeys_UserInterface_Documents_Inline___System_Int32_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.CopyTo(EmptyKeys.UserInterface.Documents.Inline[],System.Int32)">
+  CopyTo(Inline[], int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Copies the inlines to the array.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CopyTo(Inline[] array, int arrayIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>array</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a>[]</dt>
+    <dd></dd>
+    <dt><code>arrayIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_GetEnumerator_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.GetEnumerator*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_GetEnumerator" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.GetEnumerator">
+  GetEnumerator()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an enumerator of the inlines.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Inline&gt;.Enumerator GetEnumerator()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a>&gt;.<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1.enumerator">Enumerator</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_IndexOf_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.IndexOf*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_IndexOf_EmptyKeys_UserInterface_Documents_Inline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.IndexOf(EmptyKeys.UserInterface.Documents.Inline)">
+  IndexOf(Inline)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the index of the inline, -1 when it is not in the collection.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int IndexOf(Inline item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Insert_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Insert*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Insert_System_Int32_EmptyKeys_UserInterface_Documents_Inline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Insert(System.Int32,EmptyKeys.UserInterface.Documents.Inline)">
+  Insert(int, Inline)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Inserts an inline at the index.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Insert(int index, Inline item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The index.</p>
+</dd>
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd><p>The inline.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_Remove_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Remove*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_Remove_EmptyKeys_UserInterface_Documents_Inline_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.Remove(EmptyKeys.UserInterface.Documents.Inline)">
+  Remove(Inline)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes the inline.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Remove(Inline item)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <a class="xref" href="EmptyKeys.UserInterface.Documents.Inline.html">Inline</a></dt>
+    <dd><p>The inline.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True when the inline was in the collection.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Documents_InlineCollection_RemoveAt_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.RemoveAt*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Documents_InlineCollection_RemoveAt_System_Int32_" data-uid="EmptyKeys.UserInterface.Documents.InlineCollection.RemoveAt(System.Int32)">
+  RemoveAt(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes the inline at the index.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveAt(int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The index.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,251 +1,488 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class ContextLayoutManager
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class ContextLayoutManager
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class ContextLayoutManager | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ContextLayoutManager | Empty Keys UI ">
+      
+      <meta name="description" content="Implements context layout manager, used for multi-threading features of layout pass">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
-          </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.ContextLayoutManager">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_ContextLayoutManager" data-uid="EmptyKeys.UserInterface.ContextLayoutManager" class="text-break">Class ContextLayoutManager
-  </h1>
-  <div class="markdown level0 summary"><p>Implements context layout manager, used for multi-threading features of layout pass</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">ContextLayoutManager</span></div>
-  </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetHashCode()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetType()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.MemberwiseClone()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ReferenceEquals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ToString()</span>
-    </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.html">EmptyKeys.UserInterface</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_ContextLayoutManager_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public sealed class ContextLayoutManager</code></pre>
-  </div>
-  <h3 id="properties">Properties
-  </h3>
-  
-  
-  <a id="EmptyKeys_UserInterface_ContextLayoutManager_Instance_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Instance*"></a>
-  <h4 id="EmptyKeys_UserInterface_ContextLayoutManager_Instance" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Instance">Instance</h4>
-  <div class="markdown level1 summary"><p>Gets the instance.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static ContextLayoutManager Instance { get; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.ContextLayoutManager.html">ContextLayoutManager</a></td>
-        <td><p>The instance.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_ContextLayoutManager_IsLayoutDirty_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsLayoutDirty*"></a>
-  <h4 id="EmptyKeys_UserInterface_ContextLayoutManager_IsLayoutDirty" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsLayoutDirty">IsLayoutDirty</h4>
-  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether this instance is layout dirty.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public bool IsLayoutDirty { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td><p><code>true</code> if this instance is layout dirty; otherwise, <code>false</code>.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="methods">Methods
-  </h3>
-  
-  
-  <a id="EmptyKeys_UserInterface_ContextLayoutManager_CheckLock_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.CheckLock*"></a>
-  <h4 id="EmptyKeys_UserInterface_ContextLayoutManager_CheckLock" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.CheckLock">CheckLock()</h4>
-  <div class="markdown level1 summary"><p>Checks the lock.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void CheckLock()</code></pre>
-  </div>
-  
-  
-  <a id="EmptyKeys_UserInterface_ContextLayoutManager_FireLayoutUpdated_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.FireLayoutUpdated*"></a>
-  <h4 id="EmptyKeys_UserInterface_ContextLayoutManager_FireLayoutUpdated" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.FireLayoutUpdated">FireLayoutUpdated()</h4>
-  <div class="markdown level1 summary"><p>Fires the layout updated.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void FireLayoutUpdated()</code></pre>
-  </div>
-  
-  
-  <a id="EmptyKeys_UserInterface_ContextLayoutManager_Lock_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Lock*"></a>
-  <h4 id="EmptyKeys_UserInterface_ContextLayoutManager_Lock" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Lock">Lock()</h4>
-  <div class="markdown level1 summary"><p>Locks the layout pass</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void Lock()</code></pre>
-  </div>
-  
-  
-  <a id="EmptyKeys_UserInterface_ContextLayoutManager_Unlock_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Unlock*"></a>
-  <h4 id="EmptyKeys_UserInterface_ContextLayoutManager_Unlock" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Unlock">Unlock()</h4>
-  <div class="markdown level1 summary"><p>Unlocks the layout pass</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void Unlock()</code></pre>
-  </div>
-</article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-      </footer>
+
+        <article data-uid="EmptyKeys.UserInterface.ContextLayoutManager">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_ContextLayoutManager" data-uid="EmptyKeys.UserInterface.ContextLayoutManager" class="text-break">
+Class ContextLayoutManager  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Implements context layout manager, used for multi-threading features of layout pass</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class ContextLayoutManager</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">ContextLayoutManager</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
     </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_EnabledRenderWhenNeeded_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.EnabledRenderWhenNeeded*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_EnabledRenderWhenNeeded" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.EnabledRenderWhenNeeded">
+  EnabledRenderWhenNeeded
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a value enabling render when needed feature. When enabled the Draw of a root runs only when its
+layout was dirty that frame, an element of the root changed its look (UIRoot.IsRenderDirty) or IsRenderDirty
+was set since the last draw.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool EnabledRenderWhenNeeded { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_Instance_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Instance*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_Instance" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the instance.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ContextLayoutManager Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.ContextLayoutManager.html">ContextLayoutManager</a></dt>
+    <dd><p>The instance.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_IsCurrentRenderRootOnTop_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsCurrentRenderRootOnTop*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_IsCurrentRenderRootOnTop" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsCurrentRenderRootOnTop">
+  IsCurrentRenderRootOnTop
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets whether the current visual root is on top of all other UI. Used when rendering if the render engine needs to know if root is Window, Popup or Tooltip.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsCurrentRenderRootOnTop { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_IsLayoutDirty_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsLayoutDirty*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_IsLayoutDirty" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsLayoutDirty">
+  IsLayoutDirty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets whether an element in no tree has layout pending (an element of a root marks its root,
+UIRoot.IsLayoutDirty).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsLayoutDirty { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> if this instance is layout dirty; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_IsRenderDirty_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsRenderDirty*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_IsRenderDirty" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.IsRenderDirty">
+  IsRenderDirty
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets whether every root draws again: setting it to true makes each root draw on its next Draw (with
+EnabledRenderWhenNeeded), a root that draws sets it back to false. An element that changes its look marks
+only the root of its tree (UIRoot.IsRenderDirty).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsRenderDirty { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_CheckLock_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.CheckLock*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_CheckLock" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.CheckLock">
+  CheckLock()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks the lock.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CheckLock()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_FireLayoutUpdated_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.FireLayoutUpdated*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_FireLayoutUpdated" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.FireLayoutUpdated">
+  FireLayoutUpdated()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Fires the layout updated.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void FireLayoutUpdated()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_GetNextRenderId_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.GetNextRenderId*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_GetNextRenderId" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.GetNextRenderId">
+  GetNextRenderId()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets next unique render id</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long GetNextRenderId()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_Lock_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Lock*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_Lock" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Lock">
+  Lock()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Locks the layout pass</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Lock()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_ContextLayoutManager_Unlock_" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Unlock*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_ContextLayoutManager_Unlock" data-uid="EmptyKeys.UserInterface.ContextLayoutManager.Unlock">
+  Unlock()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Unlocks the layout pass</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Unlock()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

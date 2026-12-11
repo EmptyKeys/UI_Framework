@@ -1,101 +1,219 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>API Documentation. </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="API Documentation. ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="favicon.ico">
-    <link rel="stylesheet" href="styles/docfx.vendor.css">
-    <link rel="stylesheet" href="styles/docfx.css">
-    <link rel="stylesheet" href="styles/main.css">
-    <meta property="docfx:navrel" content="toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Empty Keys UI | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Empty Keys UI | Empty Keys UI ">
+      
+      
+      <link rel="icon" href="images/logo.svg">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="index.html">
-                <img id="logo" class="svg" src="logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
-          </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        <div class="article row grid">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="">
-<h1 id="api-documentation">API Documentation.</h1>
+      </nav>
+    </header>
 
-<p>See API Reference <a href="api/index.html">here</a>.</p>
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="empty-keys-ui">Empty Keys UI</h1>
+
+<p>Empty Keys UI is a XAML-based user interface library for games. Screens are built from controls, panels and shapes,
+laid out by a measure and arrange pass, connected to view models by data binding, and given their look by styles,
+templates and themes. The library runs on MonoGame and draws with the game's own graphics device.</p>
+<h2 id="assemblies">Assemblies</h2>
+<table>
+<thead>
+<tr>
+<th>Assembly</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EmptyKeys.UserInterface</code></td>
+<td>The library: elements and controls, layout panels, dependency properties, data binding, styles, templates and themes, routed events, input (keyboard, mouse, gamepad, touch), animation, MVVM helpers and the run-time XAML loader.</td>
+</tr>
+<tr>
+<td><code>EmptyKeys.UserInterface.Core</code></td>
+<td>Core types shared by the library and the renderers: <a class="xref" href="api/EmptyKeys.UserInterface.Size.html">Size</a>, <a class="xref" href="api/EmptyKeys.UserInterface.Rect.html">Rect</a>, <a class="xref" href="api/EmptyKeys.UserInterface.PointF.html">PointF</a>, <a class="xref" href="api/EmptyKeys.UserInterface.Media.ColorW.html">ColorW</a>, <a class="xref" href="api/EmptyKeys.UserInterface.Thickness.html">Thickness</a> and the abstract rendering resources.</td>
+</tr>
+<tr>
+<td><code>EmptyKeys.UserInterface.MonoGame</code></td>
+<td>The MonoGame engine: <a class="xref" href="api/EmptyKeys.UserInterface.MonoGameEngine.html">MonoGameEngine</a>, the renderer, input devices, textures, fonts, sounds and effects.</td>
+</tr>
+</tbody>
+</table>
+<p>The NuGet package <code>EmptyKeysUI_MonoGame</code> contains all three. <code>EmptyKeysUI_Generator</code> contains the UI generator
+<code>ekUiGen</code>.</p>
+<h2 id="how-a-ui-is-made">How a UI is made</h2>
+<p>A screen is written in XAML, in the XAML designer of Visual Studio (a WPF project). Then one of two things turns it
+into elements of the library:</p>
+<ul>
+<li><p><strong>The UI generator (<code>ekUiGen</code>)</strong> turns the XAML files into C# classes at build time. The root of a screen becomes a
+class derived from <a class="xref" href="api/EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a>. The generator also creates the sprite
+fonts and copies the images the markup uses:</p>
+<pre><code>ekUiGen -i &lt;directory with .xaml files&gt; -o &lt;directory for .cs files&gt; -oa &lt;directory for assets&gt; -rm MonoGame
+</code></pre>
+</li>
+<li><p><strong><a class="xref" href="api/EmptyKeys.UserInterface.Xaml.XamlLoader.html">XamlLoader</a></strong> builds a root or a resource dictionary from XAML at
+run time, for content the game loads (mods, downloaded screens). The markup can use only the types, images and
+properties the host allows.</p>
+</li>
+</ul>
+<p>The logic belongs in view models. <a class="xref" href="api/EmptyKeys.UserInterface.Mvvm.BindableBase.html">BindableBase</a> and
+<a class="xref" href="api/EmptyKeys.UserInterface.Mvvm.ViewModelBase.html">ViewModelBase</a> raise property changes,
+<a class="xref" href="api/EmptyKeys.UserInterface.Input.RelayCommand.html">RelayCommand</a> and
+<a class="xref" href="api/EmptyKeys.UserInterface.Input.AsyncRelayCommand.html">AsyncRelayCommand</a> are commands, and
+<a class="xref" href="api/EmptyKeys.UserInterface.Mvvm.ServiceManager.html">ServiceManager</a> gives view models services such as message boxes
+and the screen manager.</p>
+<h2 id="hosting-the-ui-in-a-monogame-game">Hosting the UI in a MonoGame game</h2>
+<pre><code class="lang-csharp">public class MyGame : Game
+{
+    private readonly GraphicsDeviceManager graphics;
+    private UIRoot root;
+
+    public MyGame()
+    {
+        graphics = new GraphicsDeviceManager(this);
+        // the engine needs the graphics device, so it is created with it
+        graphics.DeviceCreated += (sender, e) =&gt;
+            new MonoGameEngine(GraphicsDevice, graphics.PreferredBackBufferWidth, graphics.PreferredBackBufferHeight);
+        Content.RootDirectory = &quot;Content&quot;;
+    }
+
+    protected override void LoadContent()
+    {
+        // the library ships no fonts: the game gives it a default font
+        SpriteFont font = Content.Load&lt;SpriteFont&gt;(&quot;UI/Default&quot;);
+        FontManager.DefaultFont = Engine.Instance.Renderer.CreateFont(font);
+
+        Viewport viewport = GraphicsDevice.Viewport;
+        root = new MainScreen(viewport.Width, viewport.Height); // generated from MainScreen.xaml
+        root.DataContext = new MainViewModel();
+
+        // the fonts and images the generated screens registered
+        FontManager.Instance.LoadFonts(Content, &quot;UI&quot;);
+        ImageManager.Instance.LoadImages(Content);
+    }
+
+    protected override void Update(GameTime gameTime)
+    {
+        double elapsed = gameTime.ElapsedGameTime.TotalMilliseconds;
+        root.UpdateInput(elapsed);
+        root.UpdateLayout(elapsed);
+        base.Update(gameTime);
+    }
+
+    protected override void Draw(GameTime gameTime)
+    {
+        GraphicsDevice.Clear(Color.Black);
+        root.Draw(gameTime.ElapsedGameTime.TotalMilliseconds);
+        base.Draw(gameTime);
+    }
+}
+</code></pre>
+<p>A game with several screens (a HUD, menus over it, full-screen settings) uses a
+<a class="xref" href="api/EmptyKeys.UserInterface.Controls.ScreenManager.html">ScreenManager</a> instead of a single root: it shows screen view
+models in layers, each screen on a root of its own, and the game updates, draws and resizes the manager.</p>
+<h2 id="concepts">Concepts</h2>
+<ul>
+<li><strong>Layout.</strong> Every element is measured with the space it may take and then arranged in the space it gets. Panels
+such as <a class="xref" href="api/EmptyKeys.UserInterface.Controls.Grid.html">Grid</a> place their children; a change invalidates only the
+elements it affects.</li>
+<li><strong>Dependency properties.</strong> Properties of elements are <a class="xref" href="api/EmptyKeys.UserInterface.DependencyProperty.html">dependency properties</a>:
+their value comes from a local value, a binding, a style, a trigger, an animation or inheritance from the parent.</li>
+<li><strong>Data binding.</strong> A <a class="xref" href="api/EmptyKeys.UserInterface.Data.Binding.html">Binding</a> connects a property to a property of the
+data context, another element or a resource, in one or both directions, with converters and string formats.</li>
+<li><strong>Styles, templates and themes.</strong> A <a class="xref" href="api/EmptyKeys.UserInterface.Style.html">Style</a> sets properties and triggers, a
+control template gives a control its visual tree, and a <a class="xref" href="api/EmptyKeys.UserInterface.DataTemplate.html">DataTemplate</a>
+shows a data object. The themes in <code>EmptyKeys.UserInterface.Themes</code> (Empty Keys, Dark, Light, Fluent Dark and
+Fluent Light) are resource dictionaries with a style for every control.</li>
+<li><strong>Routed events and input.</strong> Input events travel up and down the element tree. Commands, key and gamepad bindings,
+an input map for rebinding, directional focus and on-screen glyphs of keys and gamepad buttons support games played
+with a keyboard, a mouse, a gamepad or touch.</li>
+<li><strong>Animation.</strong> A <a class="xref" href="api/EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a> animates properties, started
+from code, an event trigger or a data trigger.</li>
+</ul>
+<p>See the <a href="api/index.html">API reference</a> for all namespaces.</p>
+
 </article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
-          </div>
+
+        <div class="contribution d-print-none">
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
-        </div>
-      </footer>
-    </div>
-    
-    <script type="text/javascript" src="styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="styles/docfx.js"></script>
-    <script type="text/javascript" src="styles/main.js"></script>
+    </footer>
   </body>
 </html>

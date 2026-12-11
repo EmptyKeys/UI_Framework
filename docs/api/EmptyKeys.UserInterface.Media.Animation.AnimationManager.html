@@ -1,342 +1,416 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class AnimationManager
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class AnimationManager
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class AnimationManager | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AnimationManager | Empty Keys UI ">
+      
+      <meta name="description" content="Runs the storyboards and scroll decelerations of one root (UIRoot.Animations, updated by its UpdateLayout). Instance runs those begun on elements that are in no tree, with the frames of the root that handles input. A storyboard runs in the manager of the root of the element it was begun on and follows that element: taken out of the tree it goes on in Instance, shown again in the manager of its new root. Instance does not keep the elements alive: a storyboard that repeats forever on an element nobody uses any more is dropped with it.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
-          </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager" class="text-break">Class AnimationManager
-  </h1>
-  <div class="markdown level0 summary"><p>Implements manager for all animation storyboards and updates every frame</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">AnimationManager</span></div>
-  </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetHashCode()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetType()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.MemberwiseClone()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ReferenceEquals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ToString()</span>
-    </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.html">EmptyKeys.UserInterface.Media.Animation</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public sealed class AnimationManager</code></pre>
-  </div>
-  <h3 id="properties">Properties
-  </h3>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Instance_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Instance*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Instance" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Instance">Instance</h4>
-  <div class="markdown level1 summary"><p>Gets the instance.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static AnimationManager Instance { get; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.AnimationManager.html">AnimationManager</a></td>
-        <td><p>The instance.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h3 id="methods">Methods
-  </h3>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddScrollViewer*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddScrollViewer_EmptyKeys_UserInterface_Controls_ScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddScrollViewer(EmptyKeys.UserInterface.Controls.ScrollViewer)">AddScrollViewer(ScrollViewer)</h4>
-  <div class="markdown level1 summary"><p>Adds the scroll viewer for deceleration animation</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void AddScrollViewer(ScrollViewer viewer)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.ScrollViewer.html">ScrollViewer</a></td>
-        <td><span class="parametername">viewer</span></td>
-        <td><p>The viewer.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddStoryboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddStoryboard*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddStoryboard_EmptyKeys_UserInterface_UIElement_EmptyKeys_UserInterface_Media_Animation_Storyboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddStoryboard(EmptyKeys.UserInterface.UIElement,EmptyKeys.UserInterface.Media.Animation.Storyboard)">AddStoryboard(UIElement, Storyboard)</h4>
-  <div class="markdown level1 summary"><p>Adds the storyboard.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void AddStoryboard(UIElement host, Storyboard storyboard)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></td>
-        <td><span class="parametername">host</span></td>
-        <td><p>The host.</p>
-</td>
-      </tr>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></td>
-        <td><span class="parametername">storyboard</span></td>
-        <td><p>The storyboard.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Clear_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Clear*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Clear" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Clear">Clear()</h4>
-  <div class="markdown level1 summary"><p>Clears this instance.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void Clear()</code></pre>
-  </div>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveScrollViewer*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveScrollViewer_EmptyKeys_UserInterface_Controls_ScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveScrollViewer(EmptyKeys.UserInterface.Controls.ScrollViewer)">RemoveScrollViewer(ScrollViewer)</h4>
-  <div class="markdown level1 summary"><p>Removes the scroll viewer.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void RemoveScrollViewer(ScrollViewer viewer)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.ScrollViewer.html">ScrollViewer</a></td>
-        <td><span class="parametername">viewer</span></td>
-        <td><p>The viewer.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveStoryboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveStoryboard*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveStoryboard_EmptyKeys_UserInterface_Media_Animation_Storyboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveStoryboard(EmptyKeys.UserInterface.Media.Animation.Storyboard)">RemoveStoryboard(Storyboard)</h4>
-  <div class="markdown level1 summary"><p>Removes the storyboard.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void RemoveStoryboard(Storyboard storyboard)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></td>
-        <td><span class="parametername">storyboard</span></td>
-        <td><p>The storyboard.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Update_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Update*"></a>
-  <h4 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Update_System_Double_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Update(System.Double)">Update(Double)</h4>
-  <div class="markdown level1 summary"><p>Updates all storyboards</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public void Update(double elapsedGameTime)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Double</span></td>
-        <td><span class="parametername">elapsedGameTime</span></td>
-        <td><p>The game time.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-</article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-      </footer>
+
+        <article data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager" class="text-break">
+Class AnimationManager  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Media.html">Media</a>.<a class="xref" href="EmptyKeys.UserInterface.Media.Animation.html">Animation</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Runs the storyboards and scroll decelerations of one root (UIRoot.Animations, updated by its UpdateLayout).
+Instance runs those begun on elements that are in no tree, with the frames of the root that handles input. A
+storyboard runs in the manager of the root of the element it was begun on and follows that element: taken out
+of the tree it goes on in Instance, shown again in the manager of its new root. Instance does not keep the
+elements alive: a storyboard that repeats forever on an element nobody uses any more is dropped with it.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class AnimationManager</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AnimationManager</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
     </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Instance_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Instance*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Instance" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Instance">
+  Instance
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the manager of the animations of elements in no tree (a storyboard begun on a removed element or on one
+not shown yet). The animations of a shown element run in the manager of its root; these run with the
+frames of the root that handles input (of every root while none does).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AnimationManager Instance { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.AnimationManager.html">AnimationManager</a></dt>
+    <dd><p>The instance.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddScrollViewer*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddScrollViewer_EmptyKeys_UserInterface_Controls_ScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddScrollViewer(EmptyKeys.UserInterface.Controls.ScrollViewer)">
+  AddScrollViewer(ScrollViewer)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds the scroll viewer for deceleration animation</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddScrollViewer(ScrollViewer viewer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>viewer</code> <a class="xref" href="EmptyKeys.UserInterface.Controls.ScrollViewer.html">ScrollViewer</a></dt>
+    <dd><p>The viewer.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddStoryboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddStoryboard*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_AddStoryboard_EmptyKeys_UserInterface_UIElement_EmptyKeys_UserInterface_Media_Animation_Storyboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.AddStoryboard(EmptyKeys.UserInterface.UIElement,EmptyKeys.UserInterface.Media.Animation.Storyboard)">
+  AddStoryboard(UIElement, Storyboard)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds the storyboard begun on the host. A storyboard that already runs stays where it is and moves to the
+manager of its host's root on the next update.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddStoryboard(UIElement host, Storyboard storyboard)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>host</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The host.</p>
+</dd>
+    <dt><code>storyboard</code> <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></dt>
+    <dd><p>The storyboard.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Clear_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Clear*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Clear" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Clear">
+  Clear()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stops updating all storyboards and scroll decelerations of this manager, they keep their values.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Clear()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveScrollViewer*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveScrollViewer_EmptyKeys_UserInterface_Controls_ScrollViewer_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveScrollViewer(EmptyKeys.UserInterface.Controls.ScrollViewer)">
+  RemoveScrollViewer(ScrollViewer)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes the scroll viewer.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveScrollViewer(ScrollViewer viewer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>viewer</code> <a class="xref" href="EmptyKeys.UserInterface.Controls.ScrollViewer.html">ScrollViewer</a></dt>
+    <dd><p>The viewer.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveStoryboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveStoryboard*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_RemoveStoryboard_EmptyKeys_UserInterface_Media_Animation_Storyboard_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.RemoveStoryboard(EmptyKeys.UserInterface.Media.Animation.Storyboard)">
+  RemoveStoryboard(Storyboard)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Removes the storyboard.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveStoryboard(Storyboard storyboard)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>storyboard</code> <a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></dt>
+    <dd><p>The storyboard.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Update_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Update*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Media_Animation_AnimationManager_Update_System_Double_" data-uid="EmptyKeys.UserInterface.Media.Animation.AnimationManager.Update(System.Double)">
+  Update(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates all storyboards</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Update(double elapsedGameTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>elapsedGameTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The game time.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

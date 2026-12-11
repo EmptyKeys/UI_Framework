@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36">
+  <title>Empty Keys UI</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A3038"/>
+      <stop offset="1" stop-color="#161A1F"/>
+    </linearGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDE1E6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB547"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#tile)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <!-- three keycaps laid out like a grid: two keys over a wide one; the orange key has the focus -->
+  <rect x="10" y="10" width="20" height="20" rx="5" fill="#C96400"/>
+  <rect x="12" y="11" width="16" height="15" rx="4" fill="url(#accent)"/>
+  <rect x="34" y="10" width="20" height="20" rx="5" fill="#9AA2AC"/>
+  <rect x="36" y="11" width="16" height="15" rx="4" fill="url(#key)"/>
+  <rect x="10" y="34" width="44" height="20" rx="5" fill="#9AA2AC"/>
+  <rect x="12" y="35" width="40" height="15" rx="4" fill="url(#key)"/>
+</svg>

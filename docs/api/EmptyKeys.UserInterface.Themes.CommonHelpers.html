@@ -1,514 +1,479 @@
-﻿<!DOCTYPE html>
-<!--[if IE]><![endif]-->
+<!DOCTYPE html>
 <html>
-  
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class CommonHelpers
-   </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class CommonHelpers
-   ">
-    <meta name="generator" content="docfx 2.40.4.0">
-    
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc.html">
-    <meta property="docfx:tocrel" content="toc.html">
-    
-    
-    
+      <title>Class CommonHelpers | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CommonHelpers | Empty Keys UI ">
+      
+      <meta name="description" content="Theme helpers for creating themes and styles">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-  <body data-spy="scroll" data-target="#affix" data-offset="120">
-    <div id="wrapper">
-      <header>
-        
-        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
-          <div class="container">
-            <div class="navbar-header">
-              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-              </button>
-              
-              <a class="navbar-brand" href="../index.html">
-                <img id="logo" class="svg" src="../logo.svg" alt="">
-              </a>
-            </div>
-            <div class="collapse navbar-collapse" id="navbar">
-              <form class="navbar-form navbar-right" role="search" id="search">
-                <div class="form-group">
-                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
-                </div>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
               </form>
             </div>
           </div>
-        </nav>
-        
-        <div class="subnav navbar navbar-default">
-          <div class="container hide-when-search" id="breadcrumb">
-            <ul class="breadcrumb">
-              <li></li>
-            </ul>
-          </div>
         </div>
-      </header>
-      <div role="main" class="container body-content hide-when-search">
-        
-        <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
-          <div class="sidetoggle collapse" id="sidetoggle">
-            <div id="sidetoc"></div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="article row grid-right">
-          <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers">
-  
-  
-  <h1 id="EmptyKeys_UserInterface_Themes_CommonHelpers" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers" class="text-break">Class CommonHelpers
-  </h1>
-  <div class="markdown level0 summary"><p>Theme helpers for creating themes and styles</p>
-</div>
-  <div class="markdown level0 conceptual"></div>
-  <div class="inheritance">
-    <h5>Inheritance</h5>
-    <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">CommonHelpers</span></div>
-  </div>
-  <div class="inheritedMembers">
-    <h5>Inherited Members</h5>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.Equals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetHashCode()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.GetType()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.MemberwiseClone()</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ReferenceEquals(System.Object, System.Object)</span>
-    </div>
-    <div>
-      <span class="xref">System.Object.ToString()</span>
-    </div>
-  </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="EmptyKeys.UserInterface.Themes.html">EmptyKeys.UserInterface.Themes</a></h6>
-  <h6><strong>Assembly</strong>: EmptyKeys.UserInterface.dll</h6>
-  <h5 id="EmptyKeys_UserInterface_Themes_CommonHelpers_syntax">Syntax</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static class CommonHelpers</code></pre>
-  </div>
-  <h3 id="methods">Methods
-  </h3>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundMultiTrigger_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundMultiTrigger*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundMultiTrigger_System_Collections_Generic_List_TriggerCondition__System_String_System_String_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundMultiTrigger(System.Collections.Generic.List{TriggerCondition},System.String,System.String,System.String,System.String)">CreateBackgroundBorderForegroundMultiTrigger(List&lt;TriggerCondition&gt;, String, String, String, String)</h4>
-  <div class="markdown level1 summary"><p>Creates the background border foreground multi trigger.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static MultiTrigger CreateBackgroundBorderForegroundMultiTrigger(List&lt;TriggerCondition&gt; conditions, string backgroundKey, string borderKey, string foregroundKey, string targetName = null)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Collections.Generic.List</span>&lt;<span class="xref">TriggerCondition</span>&gt;</td>
-        <td><span class="parametername">conditions</span></td>
-        <td><p>Trigger conditions</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">backgroundKey</span></td>
-        <td><p>background resource kye</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">borderKey</span></td>
-        <td><p>border resource key</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">foregroundKey</span></td>
-        <td><p>foreground resource key</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">targetName</span></td>
-        <td><p>target name</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">MultiTrigger</span></td>
-        <td><p>new multi trigger</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundTrigger_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundTrigger*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundTrigger_EmptyKeys_UserInterface_DependencyProperty_System_Object_System_String_System_String_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundTrigger(EmptyKeys.UserInterface.DependencyProperty,System.Object,System.String,System.String,System.String,System.String)">CreateBackgroundBorderForegroundTrigger(DependencyProperty, Object, String, String, String, String)</h4>
-  <div class="markdown level1 summary"><p>Creates the background border foreground trigger.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Trigger CreateBackgroundBorderForegroundTrigger(DependencyProperty triggerProperty, object triggerValue, string backgroundKey, string borderKey, string foregroundKey, string targetName = null)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></td>
-        <td><span class="parametername">triggerProperty</span></td>
-        <td><p>The trigger property.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.Object</span></td>
-        <td><span class="parametername">triggerValue</span></td>
-        <td><p>The trigger value.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">backgroundKey</span></td>
-        <td><p>The background key.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">borderKey</span></td>
-        <td><p>The border key.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">foregroundKey</span></td>
-        <td><p>The foreground key.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">targetName</span></td>
-        <td><p>Name of the target.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Trigger.html">Trigger</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateContentPresenter_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateContentPresenter*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateContentPresenter_EmptyKeys_UserInterface_UIElement_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateContentPresenter(EmptyKeys.UserInterface.UIElement,System.String)">CreateContentPresenter(UIElement, String)</h4>
-  <div class="markdown level1 summary"><p>Creates the content presenter.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static ContentPresenter CreateContentPresenter(UIElement source, string contentBindingString)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></td>
-        <td><span class="parametername">source</span></td>
-        <td><p>The source.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">contentBindingString</span></td>
-        <td><p>The content binding string.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.ContentPresenter.html">ContentPresenter</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateLocalizationResources_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateLocalizationResources*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateLocalizationResources_EmptyKeys_UserInterface_ResourceDictionary_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateLocalizationResources(EmptyKeys.UserInterface.ResourceDictionary)">CreateLocalizationResources(ResourceDictionary)</h4>
-  <div class="markdown level1 summary"><p>Creates the localization resources.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static void CreateLocalizationResources(ResourceDictionary dictionary)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a></td>
-        <td><span class="parametername">dictionary</span></td>
-        <td><p>The dictionary.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateMarginAlignmentContentPresenter_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateMarginAlignmentContentPresenter*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateMarginAlignmentContentPresenter_EmptyKeys_UserInterface_UIElement_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateMarginAlignmentContentPresenter(EmptyKeys.UserInterface.UIElement,System.String,System.String)">CreateMarginAlignmentContentPresenter(UIElement, String, String)</h4>
-  <div class="markdown level1 summary"><p>Creates the margin alignment content presenter.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static ContentPresenter CreateMarginAlignmentContentPresenter(UIElement parent, string contentBindingString, string presenterName = &quot;&quot;)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></td>
-        <td><span class="parametername">parent</span></td>
-        <td><p>The parent.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">contentBindingString</span></td>
-        <td><p>The content binding string.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">presenterName</span></td>
-        <td><p>Name of the presenter.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.ContentPresenter.html">ContentPresenter</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreatePaddingAlignmentContentPresenter_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreatePaddingAlignmentContentPresenter*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreatePaddingAlignmentContentPresenter_EmptyKeys_UserInterface_UIElement_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreatePaddingAlignmentContentPresenter(EmptyKeys.UserInterface.UIElement,System.String,System.String)">CreatePaddingAlignmentContentPresenter(UIElement, String, String)</h4>
-  <div class="markdown level1 summary"><p>Creates the padding alignment content presenter.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static ContentPresenter CreatePaddingAlignmentContentPresenter(UIElement parent, string contentBindingString, string presenterName = &quot;&quot;)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></td>
-        <td><span class="parametername">parent</span></td>
-        <td><p>The parent.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">contentBindingString</span></td>
-        <td><p>The content binding string.</p>
-</td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">presenterName</span></td>
-        <td><p>Name of the presenter.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.Controls.ContentPresenter.html">ContentPresenter</a></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateStyles_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateStyles*"></a>
-  <h4 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateStyles_EmptyKeys_UserInterface_ResourceDictionary_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateStyles(EmptyKeys.UserInterface.ResourceDictionary)">CreateStyles(ResourceDictionary)</h4>
-  <div class="markdown level1 summary"><p>Creates the styles for UI controls</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static void CreateStyles(ResourceDictionary dictionary)</code></pre>
-  </div>
-  <h5 class="parameters">Parameters</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Name</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a></td>
-        <td><span class="parametername">dictionary</span></td>
-        <td><p>The dictionary.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-</article>
-          </div>
-          
-          <div class="hidden-sm col-md-2" role="complementary">
-            <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                </ul>
-              </div>
-              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-              <!-- <p><a class="back-to-top" href="#top">Back to top</a><p> -->
-              </nav>
-            </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
           </div>
         </div>
       </div>
-      
-      <footer>
-        <div class="grad-bottom"></div>
-        <div class="footer">
-          <div class="container">
-            <span class="pull-right">
-              <a href="#top">Back to top</a>
-            </span>
-            
-            <span>Generated by <strong>DocFX</strong></span>
-          </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
         </div>
-      </footer>
+
+        <article data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Themes_CommonHelpers" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers" class="text-break">
+Class CommonHelpers  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Themes.html">Themes</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Theme helpers for creating themes and styles</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class CommonHelpers</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">CommonHelpers</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
     </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
-    <script type="text/javascript" src="../styles/docfx.js"></script>
-    <script type="text/javascript" src="../styles/main.js"></script>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundMultiTrigger_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundMultiTrigger*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundMultiTrigger_System_Collections_Generic_List_EmptyKeys_UserInterface_TriggerCondition__System_String_System_String_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundMultiTrigger(System.Collections.Generic.List{EmptyKeys.UserInterface.TriggerCondition},System.String,System.String,System.String,System.String)">
+  CreateBackgroundBorderForegroundMultiTrigger(List&lt;TriggerCondition&gt;, string, string, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the background border foreground multi trigger.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MultiTrigger CreateBackgroundBorderForegroundMultiTrigger(List&lt;TriggerCondition&gt; conditions, string backgroundKey, string borderKey, string foregroundKey, string targetName = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>conditions</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.TriggerCondition.html">TriggerCondition</a>&gt;</dt>
+    <dd><p>Trigger conditions</p>
+</dd>
+    <dt><code>backgroundKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>background resource kye</p>
+</dd>
+    <dt><code>borderKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>border resource key</p>
+</dd>
+    <dt><code>foregroundKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>foreground resource key</p>
+</dd>
+    <dt><code>targetName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>target name</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.MultiTrigger.html">MultiTrigger</a></dt>
+    <dd><p>new multi trigger</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundTrigger_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundTrigger*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateBackgroundBorderForegroundTrigger_EmptyKeys_UserInterface_DependencyProperty_System_Object_System_String_System_String_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateBackgroundBorderForegroundTrigger(EmptyKeys.UserInterface.DependencyProperty,System.Object,System.String,System.String,System.String,System.String)">
+  CreateBackgroundBorderForegroundTrigger(DependencyProperty, object, string, string, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the background border foreground trigger.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Trigger CreateBackgroundBorderForegroundTrigger(DependencyProperty triggerProperty, object triggerValue, string backgroundKey, string borderKey, string foregroundKey, string targetName = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>triggerProperty</code> <a class="xref" href="EmptyKeys.UserInterface.DependencyProperty.html">DependencyProperty</a></dt>
+    <dd><p>The trigger property.</p>
+</dd>
+    <dt><code>triggerValue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The trigger value.</p>
+</dd>
+    <dt><code>backgroundKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The background key.</p>
+</dd>
+    <dt><code>borderKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The border key.</p>
+</dd>
+    <dt><code>foregroundKey</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The foreground key.</p>
+</dd>
+    <dt><code>targetName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Name of the target.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Trigger.html">Trigger</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateContentPresenter_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateContentPresenter*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateContentPresenter_EmptyKeys_UserInterface_UIElement_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateContentPresenter(EmptyKeys.UserInterface.UIElement,System.String)">
+  CreateContentPresenter(UIElement, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the content presenter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ContentPresenter CreateContentPresenter(UIElement source, string contentBindingString)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The source.</p>
+</dd>
+    <dt><code>contentBindingString</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The content binding string.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.ContentPresenter.html">ContentPresenter</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateLocalizationResources_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateLocalizationResources*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateLocalizationResources_EmptyKeys_UserInterface_ResourceDictionary_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateLocalizationResources(EmptyKeys.UserInterface.ResourceDictionary)">
+  CreateLocalizationResources(ResourceDictionary)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the localization resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void CreateLocalizationResources(ResourceDictionary dictionary)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dictionary</code> <a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a></dt>
+    <dd><p>The dictionary.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateMarginAlignmentContentPresenter_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateMarginAlignmentContentPresenter*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateMarginAlignmentContentPresenter_EmptyKeys_UserInterface_UIElement_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateMarginAlignmentContentPresenter(EmptyKeys.UserInterface.UIElement,System.String,System.String)">
+  CreateMarginAlignmentContentPresenter(UIElement, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the margin alignment content presenter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ContentPresenter CreateMarginAlignmentContentPresenter(UIElement parent, string contentBindingString, string presenterName = &quot;&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>parent</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The parent.</p>
+</dd>
+    <dt><code>contentBindingString</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The content binding string.</p>
+</dd>
+    <dt><code>presenterName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Name of the presenter.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.ContentPresenter.html">ContentPresenter</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreatePaddingAlignmentContentPresenter_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreatePaddingAlignmentContentPresenter*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreatePaddingAlignmentContentPresenter_EmptyKeys_UserInterface_UIElement_System_String_System_String_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreatePaddingAlignmentContentPresenter(EmptyKeys.UserInterface.UIElement,System.String,System.String)">
+  CreatePaddingAlignmentContentPresenter(UIElement, string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the padding alignment content presenter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ContentPresenter CreatePaddingAlignmentContentPresenter(UIElement parent, string contentBindingString, string presenterName = &quot;&quot;)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>parent</code> <a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a></dt>
+    <dd><p>The parent.</p>
+</dd>
+    <dt><code>contentBindingString</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The content binding string.</p>
+</dd>
+    <dt><code>presenterName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Name of the presenter.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.ContentPresenter.html">ContentPresenter</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateStyles_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateStyles*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Themes_CommonHelpers_CreateStyles_EmptyKeys_UserInterface_ResourceDictionary_" data-uid="EmptyKeys.UserInterface.Themes.CommonHelpers.CreateStyles(EmptyKeys.UserInterface.ResourceDictionary)">
+  CreateStyles(ResourceDictionary)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the styles for UI controls</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void CreateStyles(ResourceDictionary dictionary)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dictionary</code> <a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a></dt>
+    <dd><p>The dictionary.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

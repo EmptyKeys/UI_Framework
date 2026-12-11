@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class MonoGameInputDevice | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class MonoGameInputDevice | Empty Keys UI ">
+      
+      <meta name="description" content="Implements MonoGame specific input device">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice" class="text-break">
+Class MonoGameInputDevice  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Input.html">Input</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.MonoGame.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Implements MonoGame specific input device</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class MonoGameInputDevice : InputDeviceBase</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Input.InputDeviceBase.html">InputDeviceBase</a></div>
+      <div><span class="xref">MonoGameInputDevice</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice__ctor_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice__ctor" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.#ctor">
+  MonoGameInputDevice()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Input.MonoGameInputDevice.html">MonoGameInputDevice</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MonoGameInputDevice()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_GamePadState_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.GamePadState*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_GamePadState" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.GamePadState">
+  GamePadState
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the state of the game pad.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override GamePadStateBase GamePadState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.GamePadStateBase.html">GamePadStateBase</a></dt>
+    <dd><p>The state of the game pad.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_HasVirtualKeyboard_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.HasVirtualKeyboard*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_HasVirtualKeyboard" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.HasVirtualKeyboard">
+  HasVirtualKeyboard
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether <a class="xref" href="EmptyKeys.UserInterface.Input.InputDeviceBase.html#EmptyKeys_UserInterface_Input_InputDeviceBase_ShowVirtualKeyboard_System_Action_System_String__System_Action_System_String_System_String_System_Int32_">ShowVirtualKeyboard(Action&lt;string&gt;, Action, string, string, int)</a> shows a keyboard of the platform. When
+false, the gamepad A button on a text box shows the on-screen keyboard of the user interface instead.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool HasVirtualKeyboard { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> when the device shows its own keyboard; the default is <code>true</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_InputMethodState_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.InputMethodState*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_InputMethodState" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.InputMethodState">
+  InputMethodState
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the state of the input method (IME), null when the game set none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override InputMethodStateBase InputMethodState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.InputMethodStateBase.html">InputMethodStateBase</a></dt>
+    <dd><p>The state of the input method.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_KeyboardState_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.KeyboardState*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_KeyboardState" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.KeyboardState">
+  KeyboardState
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the state of the keyboard.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override KeyboardStateBase KeyboardState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.KeyboardStateBase.html">KeyboardStateBase</a></dt>
+    <dd><p>The state of the keyboard.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_MouseState_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.MouseState*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_MouseState" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.MouseState">
+  MouseState
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the state of the mouse.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override MouseStateBase MouseState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.MouseStateBase.html">MouseStateBase</a></dt>
+    <dd><p>The state of the mouse.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_TouchState_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.TouchState*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_TouchState" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.TouchState">
+  TouchState
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the state of the touch.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override TouchStateBase TouchState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Input.TouchStateBase.html">TouchStateBase</a></dt>
+    <dd><p>The state of the touch.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_SetInputMethodState_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.SetInputMethodState*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_SetInputMethodState_EmptyKeys_UserInterface_Input_InputMethodStateBase_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.SetInputMethodState(EmptyKeys.UserInterface.Input.InputMethodStateBase)">
+  SetInputMethodState(InputMethodStateBase)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the state of the input method (IME). MonoGame reports no compositions, so the game gives the
+device an implementation for its platform; null turns input methods off.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetInputMethodState(InputMethodStateBase state)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>state</code> <a class="xref" href="EmptyKeys.UserInterface.Input.InputMethodStateBase.html">InputMethodStateBase</a></dt>
+    <dd><p>The state of the input method.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_SetTextInputWindow_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.SetTextInputWindow*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_SetTextInputWindow_Microsoft_Xna_Framework_GameWindow_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.SetTextInputWindow(Microsoft.Xna.Framework.GameWindow)">
+  SetTextInputWindow(GameWindow)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the window whose typed text the keyboard reports (usually <code>Game.Window</code>), null to stop. Text boxes
+type with the keyboard layout of the system: national characters, dead keys, AltGr and Caps Lock work.
+Without a window text boxes take no text from the keyboard, so a game with text input sets it.
+The text is collected until the next input update of the UI. A game that stops updating the input of its
+UI for a while (gameplay without UI) sets null when it stops and the window again when it goes on;
+otherwise the keys typed in between go into the text box focused then. Setting the window discards the
+text collected so far.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetTextInputWindow(GameWindow window)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>window</code> <span class="xref">GameWindow</span></dt>
+    <dd><p>The window.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_ShowVirtualKeyboard_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.ShowVirtualKeyboard*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_ShowVirtualKeyboard_System_Action_System_String__System_Action_System_String_System_String_System_Int32_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.ShowVirtualKeyboard(System.Action{System.String},System.Action,System.String,System.String,System.Int32)">
+  ShowVirtualKeyboard(Action&lt;string&gt;, Action, string, string, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Shows Virtual Keyboard - this is for gamepad textbox virtual keyboard (A button)</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void ShowVirtualKeyboard(Action&lt;string&gt; onSuccess, Action onCancel = null, string defaultText = null, string title = null, int maxLength = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>onSuccess</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd><p>action on success</p>
+</dd>
+    <dt><code>onCancel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action">Action</a></dt>
+    <dd><p>action on cancel</p>
+</dd>
+    <dt><code>defaultText</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>starting text</p>
+</dd>
+    <dt><code>title</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>title of the VK UI</p>
+</dd>
+    <dt><code>maxLength</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>maximum length</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_Update_" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.Update*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Input_MonoGameInputDevice_Update" data-uid="EmptyKeys.UserInterface.Input.MonoGameInputDevice.Update">
+  Update()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Update method</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Update()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

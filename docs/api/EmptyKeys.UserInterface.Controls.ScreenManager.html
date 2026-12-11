@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ScreenManager | Empty Keys UI </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ScreenManager | Empty Keys UI ">
+      
+      <meta name="description" content="Shows screen view models in layers. Each  has a stack of screens and each live screen has its own , so focus, popups, the message box and animations belong to the screen.">
+      <link rel="icon" href="../images/logo.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="Empty Keys UI">
+            Empty Keys UI
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="EmptyKeys.UserInterface.Controls.ScreenManager">
+
+
+
+  <h1 id="EmptyKeys_UserInterface_Controls_ScreenManager" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager" class="text-break">
+Class ScreenManager  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="EmptyKeys.html">EmptyKeys</a>.<a class="xref" href="EmptyKeys.UserInterface.html">UserInterface</a>.<a class="xref" href="EmptyKeys.UserInterface.Controls.html">Controls</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>EmptyKeys.UserInterface.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Shows screen view models in layers. Each <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenLayer.html">ScreenLayer</a> has a stack of screens and each live screen
+has its own <a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a>, so focus, popups, the message box and animations belong to the screen.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class ScreenManager : IScreenManager, IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">ScreenManager</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="EmptyKeys.UserInterface.Mvvm.IScreenManager.html">IScreenManager</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="EmptyKeys_UserInterface_Controls_ScreenManager_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+The game calls <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Update_System_Double_">Update(double)</a>, <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Draw_System_Double_">Draw(double)</a> and <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Resize_System_Int32_System_Int32_">Resize(int, int)</a> of the manager instead of the
+methods of the roots. The top screen of every layer is drawn, the lower layers first; a covered screen keeps
+its root and its state but is neither updated nor drawn. Only the foreground screen, the top of the highest
+non-empty layer, gets input, and it is the root the static entry points use (MessageBox.Show).
+</p>
+<p>
+The view of a screen is the data template with the type of the screen as its key in <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Resources">Resources</a>
+(or a dictionary merged into it), registered from code with <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_RegisterView__1_System_Func_EmptyKeys_UserInterface_UIElement__">RegisterView&lt;T&gt;(Func&lt;UIElement&gt;)</a>. A template whose
+tree is a <a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a> gives the root itself; otherwise the manager makes a root whose Content and
+DataContext are the screen, with a transparent background: the screens below show through and the view draws
+its own background. <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Resources">Resources</a> is merged into the resources of every screen root, so its styles
+and fonts are shared. A screen without a view shows its text.
+</p>
+<p>
+A game root drawn next to the manager decides its own input: a root that updates its input after the manager
+takes the keyboard, the gamepad and the static message box.
+</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager__ctor_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager__ctor_System_Boolean_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.#ctor(System.Boolean)">
+  ScreenManager(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html">ScreenManager</a> class with the size of the viewport of the
+renderer.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenManager(bool registerAsService = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>registerAsService</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>Whether the manager registers itself as the <a class="xref" href="EmptyKeys.UserInterface.Mvvm.IScreenManager.html">IScreenManager</a>
+service; <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Dispose">Dispose()</a> removes it again.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager__ctor_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.#ctor*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager__ctor_System_Int32_System_Int32_System_Boolean_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.#ctor(System.Int32,System.Int32,System.Boolean)">
+  ScreenManager(int, int, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html">ScreenManager</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenManager(int width, int height, bool registerAsService = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The width of the screen roots (device pixels).</p>
+</dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The height of the screen roots (device pixels).</p>
+</dd>
+    <dt><code>registerAsService</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>Whether the manager registers itself as the <a class="xref" href="EmptyKeys.UserInterface.Mvvm.IScreenManager.html">IScreenManager</a>
+service; <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Dispose">Dispose()</a> removes it again.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_BackHintText_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.BackHintText*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_BackHintText" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.BackHintText">
+  BackHintText
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the hint text of the back input bindings, which a hint bar in the screen shows while the screen
+can close. Null by default: no hint.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string BackHintText { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_EnterTransition_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.EnterTransition*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_EnterTransition" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.EnterTransition">
+  EnterTransition
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the storyboard begun on the root of a screen when it is pushed, null for none. Each root
+begins its own copy; an animation without a target animates the root. The default fades the Opacity of the
+root in.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Storyboard EnterTransition { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_ExitTransition_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.ExitTransition*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_ExitTransition" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.ExitTransition">
+  ExitTransition
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the storyboard begun on the root of a shown screen when it closes, null for none: the root
+stays drawn, without input, until the storyboard ends, then it is dropped. It must end. The default fades
+the Opacity of the root out.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Storyboard ExitTransition { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Media.Animation.Storyboard.html">Storyboard</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Foreground_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Foreground*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Foreground" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Foreground">
+  Foreground
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the root of the foreground screen, the top of the highest non-empty layer: the only root that gets
+input. Null when no screen is open.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public UIRoot Foreground { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_HandlesBackInput_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.HandlesBackInput*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_HandlesBackInput" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.HandlesBackInput">
+  HandlesBackInput
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets whether the roots of screens shown from now on get input bindings for the cancel gestures of
+their input map (<a class="xref" href="EmptyKeys.UserInterface.Input.InputAction.html#EmptyKeys_UserInterface_Input_InputAction_Cancel">Cancel</a>: Escape and the gamepad B button by default) that call
+<a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_TryHandleBack">TryHandleBack()</a>. The bindings can execute while the foreground screen can close; controls that
+take the cancel input themselves (an open drop-down, a menu, the message box) and input bindings of the
+view for the same gestures win. True by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HandlesBackInput { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_ReplayForegroundOnUncover_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.ReplayForegroundOnUncover*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_ReplayForegroundOnUncover" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.ReplayForegroundOnUncover">
+  ReplayForegroundOnUncover
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets whether closing the last screen of a layer begins the entrance of the top screen of the
+highest non-empty layer below it again (an always shown HUD slides in again when the menus over it close).
+False by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ReplayForegroundOnUncover { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Resources_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Resources*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Resources" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Resources">
+  Resources
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the resources merged into the resources of every screen root: the data templates of the screen views
+(keyed by the type of the screen), styles and fonts.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ResourceDictionary Resources { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.ResourceDictionary.html">ResourceDictionary</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Roots_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Roots*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Roots" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Roots">
+  Roots
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the roots that are drawn, in drawing order: per layer from the bottom, the top screen and then the
+screens whose exit runs.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;UIRoot&gt; Roots { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Close_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Close*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Close_EmptyKeys_UserInterface_Mvvm_ScreenViewModel_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Close(EmptyKeys.UserInterface.Mvvm.ScreenViewModel)">
+  Close(ScreenViewModel)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Closes the screen wherever it is in its stack; when it was the top, the screen below it is shown and
+activated again. A screen whose <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html#EmptyKeys_UserInterface_Mvvm_ScreenViewModel_CanClose">CanClose</a> is false stays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Close(ScreenViewModel screen)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>screen</code> <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html">ScreenViewModel</a></dt>
+    <dd><p>The screen.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True when the screen was closed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_CloseAll_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.CloseAll*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_CloseAll" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.CloseAll">
+  CloseAll()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Closes every screen of every layer at once, covered screens and screens that cannot close included, so
+each runs its <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html#EmptyKeys_UserInterface_Mvvm_ScreenViewModel_OnClosing">OnClosing()</a>. For shutting down: there are no transitions.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CloseAll()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Dispose_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Dispose*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Dispose" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Dispose">
+  Dispose()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Closes every screen at once (<a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_CloseAll">CloseAll()</a>) and removes the manager from the services when it
+registered itself.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Draw_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Draw*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Draw_System_Double_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Draw(System.Double)">
+  Draw(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Draws the roots in <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Roots">Roots</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Draw(double elapsedGameTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>elapsedGameTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The elapsed game time (TotalMilliseconds).</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_GetRoot_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.GetRoot*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_GetRoot_EmptyKeys_UserInterface_Mvvm_ScreenViewModel_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.GetRoot(EmptyKeys.UserInterface.Mvvm.ScreenViewModel)">
+  GetRoot(ScreenViewModel)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the root of an open screen, shown or covered.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public UIRoot GetRoot(ScreenViewModel screen)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>screen</code> <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html">ScreenViewModel</a></dt>
+    <dd><p>The screen.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a></dt>
+    <dd><p>The root, null when the screen is not open.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Pop_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Pop*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Pop_EmptyKeys_UserInterface_Mvvm_ScreenLayer_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Pop(EmptyKeys.UserInterface.Mvvm.ScreenLayer)">
+  Pop(ScreenLayer)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Closes the top screen of the layer, the screen below it is shown again.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Pop(ScreenLayer layer = ScreenLayer.Content)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layer</code> <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenLayer.html">ScreenLayer</a></dt>
+    <dd><p>The layer.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Push_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Push*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Push_EmptyKeys_UserInterface_Mvvm_ScreenViewModel_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Push(EmptyKeys.UserInterface.Mvvm.ScreenViewModel)">
+  Push(ScreenViewModel)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pushes the screen onto the stack of its <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html#EmptyKeys_UserInterface_Mvvm_ScreenViewModel_Layer">Layer</a>: the top screen of that layer
+is covered (it stays alive) and the new screen is shown and activated.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Push(ScreenViewModel screen)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>screen</code> <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html">ScreenViewModel</a></dt>
+    <dd><p>The screen.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_RegisterView_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.RegisterView*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_RegisterView__1_System_Func_EmptyKeys_UserInterface_UIElement__" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.RegisterView``1(System.Func{EmptyKeys.UserInterface.UIElement})">
+  RegisterView&lt;T&gt;(Func&lt;UIElement&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers the view of a screen type: a data template with the type as its key in <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Resources">Resources</a>
+that creates the view with the factory. The factory makes a new view each time. A view that is a
+<a class="xref" href="EmptyKeys.UserInterface.Controls.UIRoot.html">UIRoot</a> is the root of the screen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RegisterView&lt;T&gt;(Func&lt;UIElement&gt; factory) where T : ScreenViewModel</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>factory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.UIElement.html">UIElement</a>&gt;</dt>
+    <dd><p>The factory of the view.</p>
+</dd>
+  </dl>
+
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd><p>The type of the screen.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_ReplayEnter_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.ReplayEnter*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_ReplayEnter_EmptyKeys_UserInterface_Mvvm_ScreenViewModel_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.ReplayEnter(EmptyKeys.UserInterface.Mvvm.ScreenViewModel)">
+  ReplayEnter(ScreenViewModel)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Begins <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_EnterTransition">EnterTransition</a> again on the root of the screen when it is shown.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReplayEnter(ScreenViewModel screen)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>screen</code> <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html">ScreenViewModel</a></dt>
+    <dd><p>The screen.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Resize_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Resize*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Resize_System_Int32_System_Int32_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Resize(System.Int32,System.Int32)">
+  Resize(int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Resizes the roots of all live screens, covered ones included, and the roots made later.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Resize(int width, int height)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The width (device pixels).</p>
+</dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The height (device pixels).</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Top_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Top*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Top_EmptyKeys_UserInterface_Mvvm_ScreenLayer_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Top(EmptyKeys.UserInterface.Mvvm.ScreenLayer)">
+  Top(ScreenLayer)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the top screen of the layer.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenViewModel Top(ScreenLayer layer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layer</code> <a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenLayer.html">ScreenLayer</a></dt>
+    <dd><p>The layer.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html">ScreenViewModel</a></dt>
+    <dd><p>The top screen, null when the layer is empty.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_TryHandleBack_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.TryHandleBack*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_TryHandleBack" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.TryHandleBack">
+  TryHandleBack()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Closes the top screen of the highest non-empty layer, the reaction to a back or cancel input.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TryHandleBack()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True when a screen was closed; false when no screen is open or the top screen cannot close.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_Update_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Update*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Update_System_Double_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Update(System.Double)">
+  Update(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Runs a frame: <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_UpdateInput_System_Double_">UpdateInput(double)</a> and then <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_UpdateLayout_System_Double_">UpdateLayout(double)</a>. Call it once per frame on the
+thread that made the manager, also while no screen is open.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Update(double elapsedGameTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>elapsedGameTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The elapsed game time (TotalMilliseconds).</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_UpdateInput_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.UpdateInput*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_UpdateInput_System_Double_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.UpdateInput(System.Double)">
+  UpdateInput(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The first half of <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Update_System_Double_">Update(double)</a>, for a game that does something between the input and the layout:
+the dispatcher queue of the thread and the input of the foreground screen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateInput(double elapsedGameTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>elapsedGameTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The elapsed game time (TotalMilliseconds).</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="EmptyKeys_UserInterface_Controls_ScreenManager_UpdateLayout_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.UpdateLayout*"></a>
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_UpdateLayout_System_Double_" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.UpdateLayout(System.Double)">
+  UpdateLayout(double)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The second half of <a class="xref" href="EmptyKeys.UserInterface.Controls.ScreenManager.html#EmptyKeys_UserInterface_Controls_ScreenManager_Update_System_Double_">Update(double)</a>: the layout and animations of every drawn root.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateLayout(double elapsedGameTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>elapsedGameTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The elapsed game time (TotalMilliseconds).</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="EmptyKeys_UserInterface_Controls_ScreenManager_Closed" data-uid="EmptyKeys.UserInterface.Controls.ScreenManager.Closed">
+  Closed
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Occurs after a screen was closed and removed from its stack. The screen ran its
+<a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html#EmptyKeys_UserInterface_Mvvm_ScreenViewModel_OnClosing">OnClosing()</a> and is not disposed by the manager.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event Action&lt;ScreenViewModel&gt; Closed</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="EmptyKeys.UserInterface.Mvvm.ScreenViewModel.html">ScreenViewModel</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
